@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-29T19:20:13+00:00",
+ "updated": "2026-11-30T02:46:35+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -64,6 +64,36 @@
   "arXiv AI"
  ],
  "arxiv": [
+  {
+   "id": "2611.35089",
+   "source": "arXiv",
+   "title": "Spin-resolved Andreev spectra in spin-orbit-coupled Josephson junctions with mixed-parity pairing",
+   "authors": [
+    "Markus Plautz",
+    "Florinda Viñas Boström",
+    "Antonio L. R. Manesco",
+    "et al."
+   ],
+   "n_authors": 5,
+   "date": "2026-11-25",
+   "updated": "2026-11-25",
+   "category": "cond-mat.mes-hall",
+   "cross_list": true,
+   "abstract": "Proximitized semiconductor Josephson junctions can host mixed singlet and triplet pairing, which modifies the spin-resolved spectrum of their Andreev bound states. We develop an analytical description of quasi-one-dimensional junctions with intrinsic spin-orbit coupling and effective (s+p)-wave pairing, such as expected in hole-gas-based junctions. We derive the Andreev reflection matrices and bound-state conditions in the limits of strong and weak spin-orbit coupling, retaining the band-dependent Fermi momenta and velocities. In the strong-coupling regime, interband pairing is suppressed and the two spin-orbit bands acquire distinct gaps determined by the projection of the triplet pairing onto the spin-orbit axis. In the weak-coupling regime, misalignment of these axes produces spin-mixing Andreev reflection. We calculate the reflection matrices through second order in spin-orbit coupling and identify how the interface spin rotations combine with propagation through the normal region to determine the level splitting. Comparisons with real-space tight-binding calculations validate the analytical spectra and their dependence on spin-orbit strength. Our results clarify how this mixed pairing shapes the Andreev spectrum and provide a basis for assessing its impact on devices such as Andreev spin qubits.",
+   "url": "https://arxiv.org/abs/2611.35089",
+   "pdf": "https://arxiv.org/pdf/2611.35089",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Triplet and ruthenates",
+    "Vortices and junctions"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.mes-hall",
+    "cond-mat.supr-con"
+   ]
+  },
   {
    "id": "2611.34000",
    "source": "arXiv",
@@ -2282,33 +2312,6 @@
     "cond-mat.mes-hall",
     "cond-mat.supr-con"
    ]
-  },
-  {
-   "id": "2611.17001",
-   "source": "arXiv",
-   "title": "Reflection Zeros Set the Scattering Invariant of Finite Majorana Wires",
-   "authors": [
-    "Alex Krasnok"
-   ],
-   "n_authors": 1,
-   "date": "2026-11-12",
-   "updated": "2026-11-12",
-   "category": "cond-mat.mes-hall",
-   "cross_list": true,
-   "abstract": "Majorana modes, zero-energy excitations of superconducting wires that are their own antiparticles, could store quantum information protected from local noise. In transport experiments, however, ordinary bound states mimic their signature, a conductance peak at zero voltage, and whether Majorana modes have been observed remains debated. A sign, Q, of the electron reflection at zero energy marks the topological phase of a long wire, but what Q certifies in a finite device has been unclear. Here we show for the first time that Q counts reflectionless states, waves that enter through one contact and leave entirely through the other: Q=-1 when an odd number of them lie in the lower half of the complex energy plane. In a finite wire this means that the two Majorana modes are split by less than their coupling to the contacts. With equal contacts, every sign change of Q, including the bulk topological transition, is an exceptional point at which two such states merge and transmission is maximally flat. At zero temperature, Q=-1 exactly when the zero-bias conductance measured at a contact exceeds e²/h. These results show what transport can certify about a Majorana device and how to read the invariant from conductance.",
-   "url": "https://arxiv.org/abs/2611.17001",
-   "pdf": "https://arxiv.org/pdf/2611.17001",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Topological"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.mes-hall",
-    "cond-mat.supr-con",
-    "physics.optics"
-   ]
   }
  ],
  "journals": [
@@ -2753,25 +2756,6 @@
    "kind": ""
   },
   {
-   "id": "10.1103/lrhl-j9bt",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
-   "authors": [
-    "Mitsuaki Kawamura",
-    "Takuya Nomoto",
-    "Niklas Witt",
-    "et al."
-   ],
-   "n_authors": 4,
-   "date": "2026-11-03",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/lrhl-j9bt",
-   "doi": "10.1103/lrhl-j9bt",
-   "topics": [],
-   "kind": "computation"
-  },
-  {
    "id": "10.1103/g262-dlhf",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
@@ -2791,6 +2775,25 @@
     "Vortices and junctions"
    ],
    "kind": ""
+  },
+  {
+   "id": "10.1103/lrhl-j9bt",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
+   "authors": [
+    "Mitsuaki Kawamura",
+    "Takuya Nomoto",
+    "Niklas Witt",
+    "et al."
+   ],
+   "n_authors": 4,
+   "date": "2026-11-03",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/lrhl-j9bt",
+   "doi": "10.1103/lrhl-j9bt",
+   "topics": [],
+   "kind": "computation"
   },
   {
    "id": "10.1103/qp2j-p4xh",
@@ -3233,27 +3236,6 @@
    "kind": ""
   },
   {
-   "id": "10.1038/s41467-026-73705-w",
-   "source": "Nat. Commun.",
-   "journal": "Nature Communications",
-   "title": "Addendum: Magnetic field screening in hydrogen-rich high-temperature superconductors",
-   "authors": [
-    "V. S. Minkov",
-    "E. F. Talantsev",
-    "S. L. Bud’ko",
-    "et al."
-   ],
-   "n_authors": 5,
-   "date": "2026-10-06",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/s41467-026-73705-w",
-   "doi": "10.1038/s41467-026-73705-w",
-   "topics": [
-    "Hydrides"
-   ],
-   "kind": ""
-  },
-  {
    "id": "10.1038/s41467-026-78385-0",
    "source": "Nat. Commun.",
    "journal": "Nature Communications",
@@ -3271,6 +3253,27 @@
    "doi": "10.1038/s41467-026-78385-0",
    "topics": [
     "Kagome"
+   ],
+   "kind": ""
+  },
+  {
+   "id": "10.1038/s41467-026-73705-w",
+   "source": "Nat. Commun.",
+   "journal": "Nature Communications",
+   "title": "Addendum: Magnetic field screening in hydrogen-rich high-temperature superconductors",
+   "authors": [
+    "V. S. Minkov",
+    "E. F. Talantsev",
+    "S. L. Bud’ko",
+    "et al."
+   ],
+   "n_authors": 5,
+   "date": "2026-10-06",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/s41467-026-73705-w",
+   "doi": "10.1038/s41467-026-73705-w",
+   "topics": [
+    "Hydrides"
    ],
    "kind": ""
   },
@@ -4354,28 +4357,6 @@
    "doi": "10.1038/s41535-026-00916-1",
    "topics": [
     "Kagome"
-   ],
-   "kind": "experiment"
-  },
-  {
-   "id": "10.1126/science.ads0189",
-   "source": "Science",
-   "journal": "Science",
-   "title": "Observation of quantum vortex core fractionalization and skyrmion formation in a superconductor",
-   "authors": [
-    "Yu Zheng",
-    "Quanxin Hu",
-    "Xin Yu",
-    "et al."
-   ],
-   "n_authors": 17,
-   "date": "2026-07-02",
-   "abstract": "Magnetic fields can penetrate a superconductor in the form of quantum vortices, which consist of a core singularity with circulating currents.",
-   "url": "https://doi.org/10.1126/science.ads0189",
-   "doi": "10.1126/science.ads0189",
-   "topics": [
-    "Topological",
-    "Vortices and junctions"
    ],
    "kind": "experiment"
   }
