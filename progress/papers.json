@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-01T05:54:31+00:00",
+ "updated": "2026-12-02T03:04:07+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -47,7 +47,6 @@
   ]
  },
  "sources_ok": [
-  "arXiv",
   "Nature",
   "Science",
   "PRL",
@@ -60,8 +59,7 @@
   "Phys.org",
   "Physics World",
   "APS Physics",
-  "Quanta Magazine",
-  "arXiv AI"
+  "Quanta Magazine"
  ],
  "arxiv": [
   {
@@ -2318,6 +2316,49 @@
  ],
  "journals": [
   {
+   "id": "10.1038/s41586-026-11486-4",
+   "source": "Nature",
+   "journal": "Nature",
+   "title": "Hole- and electron-doped infinite-layer cuprate superconductors",
+   "authors": [
+    "Fengzhe Wang",
+    "Yueying Li",
+    "Heng Wang",
+    "et al."
+   ],
+   "n_authors": 12,
+   "date": "2026-12-01",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/s41586-026-11486-4",
+   "doi": "10.1038/s41586-026-11486-4",
+   "topics": [
+    "Cuprates",
+    "Nickelates"
+   ],
+   "kind": ""
+  },
+  {
+   "id": "10.1103/ss56-pcxt",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "Magnetic-field-induced superconductivity in hexalayer rhombohedral graphene",
+   "authors": [
+    "Jinghao Deng",
+    "Jiabin Xie",
+    "Hongyuan Li",
+    "et al."
+   ],
+   "n_authors": 8,
+   "date": "2026-12-01",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/ss56-pcxt",
+   "doi": "10.1103/ss56-pcxt",
+   "topics": [
+    "Moiré and 2D"
+   ],
+   "kind": ""
+  },
+  {
    "id": "10.1103/8h19-327p",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
@@ -3341,25 +3382,6 @@
    "kind": ""
   },
   {
-   "id": "10.1103/y1xf-tkm4",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "Magnetic Exchange-Coupled Superconducting Devices with Broken Symmetry for Cryogenic Memory",
-   "authors": [
-    "Josep Ingla-Aynés",
-    "Lina Johnsen Kamra",
-    "Franklin Dai",
-    "et al."
-   ],
-   "n_authors": 8,
-   "date": "2026-10-05",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/y1xf-tkm4",
-   "doi": "10.1103/y1xf-tkm4",
-   "topics": [],
-   "kind": ""
-  },
-  {
    "id": "10.1038/s41567-026-03469-z",
    "source": "Nat. Phys.",
    "journal": "Nature Physics",
@@ -4343,27 +4365,6 @@
     "Cuprates"
    ],
    "kind": ""
-  },
-  {
-   "id": "10.1038/s41535-026-00916-1",
-   "source": "npj Quantum Mater.",
-   "journal": "npj Quantum Materials",
-   "title": "Observation of ubiquitous charge correlations and hidden quantum critical point in hole-doped kagome superconductors",
-   "authors": [
-    "Ilija K. Nikolov",
-    "Giuseppe Allodi",
-    "Adrien Rosuel",
-    "et al."
-   ],
-   "n_authors": 12,
-   "date": "2026-07-04",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/s41535-026-00916-1",
-   "doi": "10.1038/s41535-026-00916-1",
-   "topics": [
-    "Kagome"
-   ],
-   "kind": "experiment"
   }
  ],
  "news": [
@@ -4388,56 +4389,15 @@
    "topics": []
   },
   {
-   "id": "https://phys.org/news/2026-11-superconducting-qubits-suppressing-unwanted-state.html",
+   "id": "https://phys.org/news/2026-11-secret-strange-metals-quantum-statistics.html",
    "source": "Phys.org",
-   "title": "Reading superconducting qubits while suppressing unwanted state transitions",
-   "date": "2026-11-16",
-   "summary": "Recently an artificial intelligence proved an 18-year-old conjecture in computer science, called the Aaronson–Ambainis conjecture. The proof settles a long-standing conjecture (educated guess) that eliminates one proposed route to enormous quantum computer speedups, ruling out…",
-   "url": "https://phys.org/news/2026-11-superconducting-qubits-suppressing-unwanted-state.html",
+   "title": "The secret of 'strange metals' may lie in quantum statistics, not collisions",
+   "date": "2026-11-19",
+   "summary": "In an ordinary metal, electrons behave like well-defined particles that occasionally bump into imperfections or vibrations of the crystal. Many materials with strong electron–electron interactions, including the copper-oxide (cuprate) superconductors, break these rules. In these…",
+   "url": "https://phys.org/news/2026-11-secret-strange-metals-quantum-statistics.html",
    "topics": [
-    "Iron-based",
-    "Quantum devices"
+    "Cuprates"
    ]
-  },
-  {
-   "id": "https://phys.org/news/2026-11-zn-doping-reveals-robust-gap.html",
-   "source": "Phys.org",
-   "title": "Zn doping reveals robust two-gap superconductivity in FeSe",
-   "date": "2026-11-12",
-   "summary": "Researchers using the Steady High Magnetic Field Facility have found that zinc doping unexpectedly alters the superconducting properties of iron selenide (FeSe) while preserving its two-gap superconducting state.",
-   "url": "https://phys.org/news/2026-11-zn-doping-reveals-robust-gap.html",
-   "topics": [
-    "Iron-based"
-   ]
-  },
-  {
-   "id": "https://phys.org/news/2026-11-superconducting-vortices-experimental-evidence-clogging.html",
-   "source": "Phys.org",
-   "title": "Superconducting vortices provide experimental evidence that clogging is a phase transition",
-   "date": "2026-11-11",
-   "summary": "Clogging is a phenomenon in which moving particles get stuck, slowing or blocking the flow, but how this transition occurs has remained experimentally unproven. Researchers from Science Tokyo studied superconducting vortices to demonstrate that clogging is a nonequilibrium phase…",
-   "url": "https://phys.org/news/2026-11-superconducting-vortices-experimental-evidence-clogging.html",
-   "topics": [
-    "Vortices and junctions"
-   ]
-  },
-  {
-   "id": "https://phys.org/news/2026-11-paired-electron-pairing-room-temperature.html",
-   "source": "Phys.org",
-   "title": "Paired but out of step: Why electron pairing alone is not enough for room-temperature superconductivity",
-   "date": "2026-11-06",
-   "summary": "Levitating trains, ultra-efficient energy storage, and quantum computers: superconductivity could unlock a wealth of possibilities for the future. New research led by scientists from Utrecht, Leiden, and Munich has now shed light on one of the key requirements for achieving…",
-   "url": "https://phys.org/news/2026-11-paired-electron-pairing-room-temperature.html",
-   "topics": []
-  },
-  {
-   "id": "https://phys.org/news/2026-11-laser-superconductivity-nanoscale.html",
-   "source": "Phys.org",
-   "title": "A laser can draw superconductivity at the nanoscale",
-   "date": "2026-11-03",
-   "summary": "Researchers from ICMAB-CSIC, the Politecnico di Milano and Université de Liège have adapted a direct laser writing technique that allows them to \"draw\" superconducting properties in a material. The result is a new way to locally program the behavior of a superconductor, tuning…",
-   "url": "https://phys.org/news/2026-11-laser-superconductivity-nanoscale.html",
-   "topics": []
   },
   {
    "id": "http://link.aps.org/doi/10.1103/Physics.19.s138",
@@ -4448,29 +4408,6 @@
    "url": "http://link.aps.org/doi/10.1103/Physics.19.s138",
    "topics": [
     "Electron–phonon"
-   ]
-  },
-  {
-   "id": "https://phys.org/news/2026-10-ute-reveals-flavors-superconductivity-extreme.html",
-   "source": "Phys.org",
-   "title": "UTe₂ reveals two flavors of superconductivity under extreme pressure",
-   "date": "2026-10-30",
-   "summary": "Quantum researchers are searching for a topological superconductor—a material that, if discovered, would allow major advances in quantum computing by combining two distinct \"flavors\" of superconductivity.",
-   "url": "https://phys.org/news/2026-10-ute-reveals-flavors-superconductivity-extreme.html",
-   "topics": [
-    "Heavy fermions",
-    "Topological"
-   ]
-  },
-  {
-   "id": "https://phys.org/news/2026-10-unusual-quantum-states-layer-graphene.html",
-   "source": "Phys.org",
-   "title": "Unusual quantum states in six-layer graphene offer clues to superconductivity",
-   "date": "2026-10-30",
-   "summary": "Graphene, a material consisting of a sheet of carbon atoms arranged in a honeycomb pattern, has proved promising for various technological applications. Materials in which several layers of graphene are stacked together can exhibit different advantageous properties.",
-   "url": "https://phys.org/news/2026-10-unusual-quantum-states-layer-graphene.html",
-   "topics": [
-    "Moiré and 2D"
    ]
   },
   {
@@ -4485,17 +4422,6 @@
    ]
   },
   {
-   "id": "https://phys.org/news/2026-10-terahertz-distinguishes-groups-particles-superconducting.html",
-   "source": "Phys.org",
-   "title": "Terahertz light distinguishes two groups of particles trapped inside superconducting vortices",
-   "date": "2026-10-29",
-   "summary": "Scientists at Rutgers and in Estonia have used invisible light to look into tiny magnetic whirlpools, called vortices, inside a superconductor, revealing details that could help researchers develop better materials for carrying electricity.",
-   "url": "https://phys.org/news/2026-10-terahertz-distinguishes-groups-particles-superconducting.html",
-   "topics": [
-    "Vortices and junctions"
-   ]
-  },
-  {
    "id": "http://link.aps.org/doi/10.1103/Physics.19.s134",
    "source": "APS Physics",
    "title": "Surprising Feature in a Topological Superconductor Candidate",
@@ -4505,67 +4431,6 @@
    "topics": [
     "Iron-based",
     "Topological"
-   ]
-  },
-  {
-   "id": "https://phys.org/news/2026-10-hidden-rivalry-quantum-states-heart.html",
-   "source": "Phys.org",
-   "title": "A hidden rivalry between two quantum states at the heart of superconductors",
-   "date": "2026-10-20",
-   "summary": "Transmitting electricity without losing any energy may sound impossible, yet this is precisely the promise of superconductivity. For nearly 40 years, scientists have been working to understand materials that exhibit this remarkable property at relatively high temperatures.…",
-   "url": "https://phys.org/news/2026-10-hidden-rivalry-quantum-states-heart.html",
-   "topics": []
-  },
-  {
-   "id": "https://phys.org/news/2026-10-gun-mystery-high-temperature-superconductivity.html",
-   "source": "Phys.org",
-   "title": "'Smoking gun' may help solve mystery of high-temperature superconductivity",
-   "date": "2026-10-20",
-   "summary": "Superconductivity has many important practical applications, including creating powerful magnets used in high-resolution medical scans, transporting electricity efficiently and building ultrasensitive measuring devices. Until now, understanding exactly what lay behind this…",
-   "url": "https://phys.org/news/2026-10-gun-mystery-high-temperature-superconductivity.html",
-   "topics": []
-  },
-  {
-   "id": "https://phys.org/news/2026-10-odd-molecule-difference-quantum-world.html",
-   "source": "Phys.org",
-   "title": "Even or odd numbers: A single molecule makes all the difference in the quantum world",
-   "date": "2026-10-16",
-   "summary": "The researchers in the Quantum Detection Microscopy group at CIC nanoGUNE, in collaboration with chemists at CiQUS of the University of Santiago de Compostela, have demonstrated that adding or removing a single molecule from a quantum chain can fundamentally change its…",
-   "url": "https://phys.org/news/2026-10-odd-molecule-difference-quantum-world.html",
-   "topics": []
-  },
-  {
-   "id": "https://phys.org/news/2026-10-superconducting-circuit-street-quantum.html",
-   "source": "Phys.org",
-   "title": "From spin wave to superconducting circuit: A one-way street for quantum information",
-   "date": "2026-10-14",
-   "summary": "Quantum information systems could one day shape everyday life through faster computing, sharper sensing and more secure communication. A new result from the U.S. Department of Energy's (DOE) Argonne National Laboratory and the University of Illinois Urbana-Champaign (U. of I.)…",
-   "url": "https://phys.org/news/2026-10-superconducting-circuit-street-quantum.html",
-   "topics": [
-    "Quantum devices"
-   ]
-  },
-  {
-   "id": "https://phys.org/news/2026-10-electronic-stripes-linked-unusual-vortex.html",
-   "source": "Phys.org",
-   "title": "Electronic stripes linked to unusual vortex states in a superconductor",
-   "date": "2026-10-08",
-   "summary": "Superconductors, materials that can carry electric current with an electrical resistance of zero, have proved to be promising for the development of various technologies, including medical devices, particle accelerators and quantum computers. Studying these materials could help…",
-   "url": "https://phys.org/news/2026-10-electronic-stripes-linked-unusual-vortex.html",
-   "topics": [
-    "Vortices and junctions"
-   ]
-  },
-  {
-   "id": "https://phys.org/news/2026-10-quantum-material-superconducting-states-conflicting.html",
-   "source": "Phys.org",
-   "title": "One quantum material, two superconducting states: Stretching helps explain conflicting experiments",
-   "date": "2026-10-07",
-   "summary": "Unconventional superconductors can host unusual electronic states, but understanding what drives their superconductivity becomes difficult when different forms of order coexist. The kagome metal CsV3Sb5 has become a particularly debated example.",
-   "url": "https://phys.org/news/2026-10-quantum-material-superconducting-states-conflicting.html",
-   "topics": [
-    "Kagome",
-    "Electron–phonon"
    ]
   },
   {
@@ -4589,57 +4454,6 @@
    "topics": []
   },
   {
-   "id": "https://phys.org/news/2026-10-cooper-pairs-superconducting-critical-temperature.html",
-   "source": "Phys.org",
-   "title": "Cooper pairs found above superconducting critical temperature in pair density waves",
-   "date": "2026-10-03",
-   "summary": "Physicists with the University of Illinois Urbana-Champaign's Grainger College of Engineering have identified a new form of superconducting behavior. Experiments on the metal uranium ditelluride reveal that Cooper pairs, the composite electron units responsible for…",
-   "url": "https://phys.org/news/2026-10-cooper-pairs-superconducting-critical-temperature.html",
-   "topics": [
-    "Heavy fermions"
-   ]
-  },
-  {
-   "id": "https://phys.org/news/2026-10-scientists-superconductor-reversal-symmetry.html",
-   "source": "Phys.org",
-   "title": "Scientists discover first type I superconductor that breaks time-reversal symmetry",
-   "date": "2026-10-02",
-   "summary": "Superconductors are materials that conduct electricity with no resistance and expel magnetic fields when cooled to ultralow temperatures. And depending on their quantum structure, they can also showcase strange properties like magnetic levitation. But now things are getting a…",
-   "url": "https://phys.org/news/2026-10-scientists-superconductor-reversal-symmetry.html",
-   "topics": []
-  },
-  {
-   "id": "https://phys.org/news/2026-09-scandium-electrons-room-temperature-superconductivity.html",
-   "source": "Phys.org",
-   "title": "Scandium's electrons may explain predicted room-temperature superconductivity",
-   "date": "2026-09-29",
-   "summary": "Scientists have confirmed the existence of a predicted room temperature superconductor, while explaining the microscopic mechanism that distinguishes it from a similar one discovered several years ago. The work, published in the journal Physical Review B, offers \"a theoretical…",
-   "url": "https://phys.org/news/2026-09-scandium-electrons-room-temperature-superconductivity.html",
-   "topics": [
-    "Hydrides"
-   ]
-  },
-  {
-   "id": "https://phys.org/news/2026-09-picosecond-pulses-superconductors-critical-current.html",
-   "source": "Phys.org",
-   "title": "Picosecond pulses push superconductors beyond their critical-current limit",
-   "date": "2026-09-24",
-   "summary": "Superconductors can carry electrical current without resistance, but only up to a maximum value known as the critical current. The critical current is a crucial figure of merit for applications, and materials science has long been focused on increasing this limit. Researchers at…",
-   "url": "https://phys.org/news/2026-09-picosecond-pulses-superconductors-critical-current.html",
-   "topics": []
-  },
-  {
-   "id": "https://phys.org/news/2026-09-atom-high-rails-superconducting-vortices.html",
-   "source": "Phys.org",
-   "title": "One-atom-high rails steer superconducting vortices, with temperature and magnetic field tuning their guidance",
-   "date": "2026-09-24",
-   "summary": "Researchers at the Research Center for Materials Nanoarchitectonics (MANA), a center within Japan's National Institute for Materials Science (NIMS), discovered that atomic-scale steps can guide superconducting vortices in an ultrathin superconductor.",
-   "url": "https://phys.org/news/2026-09-atom-high-rails-superconducting-vortices.html",
-   "topics": [
-    "Vortices and junctions"
-   ]
-  },
-  {
    "id": "http://link.aps.org/doi/10.1103/Physics.19.s115",
    "source": "APS Physics",
    "title": "A Type-I Superconductor Breaks Time-Reversal Symmetry",
@@ -4658,26 +4472,6 @@
    "summary": "Author(s): Sam Jarman A recent experiment points the way toward making the intense, energetic beams of positrons needed for next-generation electron–positron colliders. [Physics 19, 127] Published Fri Sep 18, 2026",
    "url": "http://link.aps.org/doi/10.1103/Physics.19.127",
    "topics": []
-  },
-  {
-   "id": "https://phys.org/news/2026-09-chemists-overturn-year-assumption-key.html",
-   "source": "Phys.org",
-   "title": "Chemists overturn 40-year assumption about a key class of superconductors",
-   "date": "2026-09-17",
-   "summary": "Scientists at Warwick have shown that a material treated for 40 years as a uniform, textbook superconductor is in fact a patchwork of different crystal structures throughout its bulk, using an advanced 3D imaging technique to see deep inside the crystal for the first time.",
-   "url": "https://phys.org/news/2026-09-chemists-overturn-year-assumption-key.html",
-   "topics": []
-  },
-  {
-   "id": "https://phys.org/news/2026-09-disorder-key-tuning-high-temperature.html",
-   "source": "Phys.org",
-   "title": "Disorder is key to tuning a high-temperature superconductor",
-   "date": "2026-09-17",
-   "summary": "Cornell physicists have discovered that minimizing disorder, not varying electron count, is the key factor for controlling superconductivity in the unique material iron selenide (FeSe), a new insight for understanding high-temperature superconductors.",
-   "url": "https://phys.org/news/2026-09-disorder-key-tuning-high-temperature.html",
-   "topics": [
-    "Iron-based"
-   ]
   },
   {
    "id": "http://link.aps.org/doi/10.1103/Physics.19.s109",
@@ -4707,15 +4501,6 @@
    "topics": [
     "Moiré and 2D"
    ]
-  },
-  {
-   "id": "http://link.aps.org/doi/10.1103/Physics.19.s103",
-   "source": "APS Physics",
-   "title": "A New Window into Atom-Thin Superconductors",
-   "date": "2026-08-11",
-   "summary": "Author(s): Ryan Wilkinson A key property of superconductors called superfluid stiffness can now be measured in a wide range of 2D systems. [Physics 19, s103] Published Tue Aug 11, 2026",
-   "url": "http://link.aps.org/doi/10.1103/Physics.19.s103",
-   "topics": []
   }
  ],
  "ai": [
