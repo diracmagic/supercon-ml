@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-10T03:20:12+00:00",
+ "updated": "2026-12-10T18:35:08+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -64,6 +64,64 @@
   "arXiv AI"
  ],
  "arxiv": [
+  {
+   "id": "2612.15130",
+   "source": "arXiv",
+   "title": "Disentangling the Origin of the Gap Structure in Fluctuation-Driven Superconductors",
+   "authors": [
+    "Jonas B. Profe",
+    "Olivier Gingras",
+    "Roser Valentí"
+   ],
+   "n_authors": 3,
+   "date": "2026-12-09",
+   "updated": "2026-12-09",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "Understanding unconventional superconductors remains a central challenge in condensed matter physics. A fundamental question is what determines the symmetry of the superconducting order in a material and how targeted material modifications can stabilize desired superconducting orders. In this paper, we analyze how the interplay between the effective pairing interaction and the electronic structure governs the superconducting order arising from fluctuation-mediated attraction. For this purpose, we examine the linearized gap equation and disentangle how its constituent components determine the ordered state. By constructing eigenfunctions of the pairing vertex in fluctuation-driven scenarios, we transform the gap equation into a rapidly convergent block-diagonal form, substantially reducing the computational cost of diagonalization. For sufficiently symmetric single-band models, we find that the pairing vertex can only select the spin-symmetry, but not the spatial symmetry of the gap, which is instead determined by the particle-particle propagator. An extension to multi-orbital systems is straightforward, however, the orbital degrees of freedom prevent general analytic results. Our approach enables more efficient gap-equation solvers and provides insight into how model modifications influence the resulting order.",
+   "url": "https://arxiv.org/abs/2612.15130",
+   "pdf": "https://arxiv.org/pdf/2612.15130",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Electron–phonon"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.15028",
+   "source": "arXiv",
+   "title": "Orbital localization dependence in full-cell dynamical mean-field theory of an infinite-layer nickelate",
+   "authors": [
+    "Linqing Peng",
+    "Huanchen Zhai",
+    "Tianyu Zhu",
+    "et al."
+   ],
+   "n_authors": 4,
+   "date": "2026-12-09",
+   "updated": "2026-12-09",
+   "category": "cond-mat.str-el",
+   "cross_list": true,
+   "abstract": "Dynamical mean-field theory (DMFT) calculations of correlated materials usually start from a downfolded low-energy model, whose construction depends on the choice of localized orbitals. In the infinite-layer nickelates, this choice alone has been found to change the correlation contribution to the quasiparticle mass enhancement by as much as a factor of three. Here, we examine the localization dependence of an ab initio full-cell formulation of DMFT, in which the impurity contains all orbitals of the unit cell and interacts through the bare Coulomb interaction, avoiding the construction of a low-energy model. Using four localization schemes for LaNiO₂, we find that the correlation contribution to the mass enhancement of the Ni 3dₓ₂₋y₂-derived band is much reduced, and varies by only 4-11%. A much larger dependence appears when the active space of the impurity solver is too small, and it is largely removed once the active space contains the strongly correlated Ni 3d and O 2p degrees of freedom. Our results suggest that much of the localization dependence seen in downfolded DFT+DMFT originates from the truncation of the correlated space. Within a full-cell treatment, this supports the standard chemical choice of a complete active space spanning the valence orbitals involved in bonding, whose adequacy can be checked in practice by monitoring convergence.",
+   "url": "https://arxiv.org/abs/2612.15028",
+   "pdf": "https://arxiv.org/pdf/2612.15028",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Nickelates"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.supr-con",
+    "physics.comp-ph",
+    "quant-ph"
+   ]
+  },
   {
    "id": "2612.14704",
    "source": "arXiv",
@@ -335,7 +393,7 @@
    ],
    "n_authors": 1,
    "date": "2026-12-08",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "category": "cond-mat.supr-con",
    "cross_list": false,
    "abstract": "We revisit the superatom picture of cuprate superconductivity by asking when a shared Cooper-pair resonance can leave a given two-superatom partnership and what that freedom implies for collective phase rigidity. In the 1999 cuprate model virtual spin excitations establish coherence among hole-cluster resonances. We propose that c-axis phonons modulate hole confinement, allowing charge to move as clusters dissolve and re-form. At fixed transfer sum t₁+t₂, connecting dimers gives finite phase stiffness at unchanged zero-flux energy per pair. Adding an intact dimer to the 2012 ring releases 2|β| per added pair. Bulk phase stiffness defines the dome, within which coherence may sustain the spin and charge gaps beyond their proposed common normal-state endpoint.",
@@ -2257,66 +2315,28 @@
     "cond-mat.dis-nn",
     "cond-mat.supr-con"
    ]
-  },
-  {
-   "id": "2611.37494",
-   "source": "arXiv",
-   "title": "Roton-Based Unified Origin of Low-Temperature Anomalies in SrTiO₃",
-   "authors": [
-    "Fernando Gómez-Ortiz",
-    "Louis Bastogne",
-    "Philippe Ghosez"
-   ],
-   "n_authors": 3,
-   "date": "2026-11-27",
-   "updated": "2026-11-27",
-   "category": "cond-mat.mtrl-sci",
-   "cross_list": true,
-   "abstract": "SrTiO₃, is known as an intriguing and fascinating compound hosting a remarkable range of low-temperature quantum phenomena, from quantum paraelectricity, to anomalous lattice dynamics and, when doped, superconductivity at exceptionally low carrier densities. Despite decades of intense debate, the potential link between these unusual features remains elusive. Here we show that, at low temperatures, bulk SrTiO₃ supports an intrinsic acousto-roto-polar composite structural instability, driven by anharmonic coupling between acoustic, oxygen-octahedra-rotation and polar phonons. A roton-like minimum develops in the transverse acoustic branch at finite wavevector, and gives rise to a coherent modulated state with a characteristic wavelength of 14-18 unit cells that reconciles seemingly disparate experimental observations accumulated over decades. Its composite character provides together a natural explanation for the long-standing Müller anomaly and for the appearance of polar nanoregions. Moreover, its long wavelength modulated character is responsible for the opening of a gap close to the conduction band minimum, providing a new microscopic channel for electron-phonon pairing and superconductivity at ultra-low carrier densities. These results establish the emergence of a roton-type acousto-roto-polar structural modulation as the unifying origin of the low-temperature physics of SrT",
-   "url": "https://arxiv.org/abs/2611.37494",
-   "pdf": "https://arxiv.org/pdf/2611.37494",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Electron–phonon"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.mtrl-sci",
-    "cond-mat.supr-con"
-   ]
-  },
-  {
-   "id": "2611.37430",
-   "source": "arXiv",
-   "title": "Shielded order",
-   "authors": [
-    "Tim Kokkeler",
-    "F. Sebastian Bergeret",
-    "Tero T. Heikkilä"
-   ],
-   "n_authors": 3,
-   "date": "2026-11-27",
-   "updated": "2026-11-27",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "We introduce the concept of shielded order in correlated electron systems. Shielded orders appear in materials that have multiple electronic instabilities, such as spin-density waves and superconductivity. We consider instabilities that compete at the level of mean-field theory and show that their interplay changes dramatically in the presence of random inhomogeneities of the dominant order parameter phase. We develop a model to describe materials with such phase disorder and show that they are very sensitive to subdominant instabilities, but only to those that are preserved upon scattering off the phase disorder. The resulting long-range orders stemming from the subdominant interaction survive as long as the dominant order does, and thus have critical temperatures that are much larger than expected based on their own interaction strength. This is due to the excitation gap introduced by the remnant short-range correlations, which shields the subdominant order. We show that if the dominant order consists of spin-density waves, s-wave superconductivity is obstructed by the local order, but a specific type of unconventional superconductivity, such as d-wave or s±-wave superconductivity, is shielded. Shielded orders can be observed if they preserve long-range order while the dominant order does not. Candidate materials displaying shielded orders are cuprates, iron pnictides, graphe",
-   "url": "https://arxiv.org/abs/2611.37430",
-   "pdf": "https://arxiv.org/pdf/2611.37430",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Cuprates",
-    "Iron-based",
-    "Moiré and 2D"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con"
-   ]
   }
  ],
  "journals": [
+  {
+   "id": "10.1103/dt7k-27hr",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "First Continuous Wave 7.1 MeV Electron Beam Acceleration with a Nb 3 Sn Superconducting Radio-Frequency Cryomodule at 4.3 K",
+   "authors": [
+    "Uttar Pudasaini",
+    "Gianluigi Ciovati",
+    "Ramakrishna Bachimanchi",
+    "et al."
+   ],
+   "n_authors": 17,
+   "date": "2026-12-10",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/dt7k-27hr",
+   "doi": "10.1103/dt7k-27hr",
+   "topics": [],
+   "kind": ""
+  },
   {
    "id": "10.1038/s41586-026-11385-8",
    "source": "Nature",
@@ -3056,25 +3076,6 @@
    "kind": ""
   },
   {
-   "id": "10.1103/lrhl-j9bt",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
-   "authors": [
-    "Mitsuaki Kawamura",
-    "Takuya Nomoto",
-    "Niklas Witt",
-    "et al."
-   ],
-   "n_authors": 4,
-   "date": "2026-11-03",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/lrhl-j9bt",
-   "doi": "10.1103/lrhl-j9bt",
-   "topics": [],
-   "kind": "computation"
-  },
-  {
    "id": "10.1103/g262-dlhf",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
@@ -3094,6 +3095,25 @@
     "Vortices and junctions"
    ],
    "kind": ""
+  },
+  {
+   "id": "10.1103/lrhl-j9bt",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
+   "authors": [
+    "Mitsuaki Kawamura",
+    "Takuya Nomoto",
+    "Niklas Witt",
+    "et al."
+   ],
+   "n_authors": 4,
+   "date": "2026-11-03",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/lrhl-j9bt",
+   "doi": "10.1103/lrhl-j9bt",
+   "topics": [],
+   "kind": "computation"
   },
   {
    "id": "10.1103/qp2j-p4xh",
@@ -3293,25 +3313,6 @@
    "abstract": "",
    "url": "https://doi.org/10.1103/7bh1-v73z",
    "doi": "10.1103/7bh1-v73z",
-   "topics": [],
-   "kind": ""
-  },
-  {
-   "id": "10.1103/jkkp-z93h",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "Enhanced superconductivity at quantum-critical KTaO3 interfaces",
-   "authors": [
-    "Jieun Kim",
-    "Muqing Yu",
-    "Ahmed Omran",
-    "et al."
-   ],
-   "n_authors": 9,
-   "date": "2026-10-13",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/jkkp-z93h",
-   "doi": "10.1103/jkkp-z93h",
    "topics": [],
    "kind": ""
   },
