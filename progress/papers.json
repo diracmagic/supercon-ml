@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-09T11:42:44+00:00",
+ "updated": "2026-12-10T03:20:12+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -58,11 +58,133 @@
   "npj Quantum Mater.",
   "Nature News",
   "Phys.org",
+  "Physics World",
   "APS Physics",
   "Quanta Magazine",
   "arXiv AI"
  ],
  "arxiv": [
+  {
+   "id": "2612.14704",
+   "source": "arXiv",
+   "title": "Altermagnetic Fermi superfluids at the BEC-BCS crossover",
+   "authors": [
+    "Xia-Ji Liu",
+    "Hui Hu"
+   ],
+   "n_authors": 2,
+   "date": "2026-12-09",
+   "updated": "2026-12-09",
+   "category": "cond-mat.quant-gas",
+   "cross_list": true,
+   "abstract": "We investigate the zero-temperature phase diagram of a two-dimensional s-wave Fermi superfluid with d-wave altermagnetic spin splitting across the BEC-BCS crossover, using Gaussian pair-fluctuation theory beyond mean-field. We predict a remarkably broad stability window for the inhomogeneous Fulde-Ferrell-Larkin-Ovchinnikov (FFLO) superfluid, which emerges beyond a critical altermagnetic coupling λc and extends from the BCS regime into the crossover region. The instability of the uniform superfluid is driven by two distinct mechanisms: quasiparticle gap closing on the BCS side and softening of a finite-momentum roton minimum in the Goldstone-mode dispersion near the crossover. Both are unified by the Landau criterion, according to which the critical superfluid velocity vanishes at λc through either fermionic or collective excitations. At weak attraction, the FFLO phase terminates at a second critical coupling λFFLO, beyond which the system becomes normal. Remarkably, for sufficiently strong altermagnetic coupling, a re-entrant FFLO phase emerges, enclosing a pocket of normal state on the BCS side. We further show that altermagnetism substantially reshapes the equation of state, with modest effects in the BCS regime but pronounced changes near unitarity and on the BEC side, where the effective mass of composite bosons is enhanced.",
+   "url": "https://arxiv.org/abs/2612.14704",
+   "pdf": "https://arxiv.org/pdf/2612.14704",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Moiré and 2D"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.quant-gas",
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.14288",
+   "source": "arXiv",
+   "title": "Triplet Pairing in an Altermagnetic Hubbard Model for Ultracold Atoms",
+   "authors": [
+    "Tao Cheng",
+    "Wei-Jian Liang",
+    "Jian-Jian Miao",
+    "et al."
+   ],
+   "n_authors": 4,
+   "date": "2026-12-09",
+   "updated": "2026-12-09",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "We study pairing in an altermagnetic Hubbard model proposed for ultracold atoms within the random-phase approximation. We find that diagonal-bond spin-triplet p-wave pairing dominates over singlet pairing in a finite parameter regime. This competition is governed by Fermi-surface evolution: as the α pockets shrink toward the Lifshitz transition, the dominant wave vector of the magnetic response shifts toward Γ in the folded Brillouin zone, increasing the relative importance of small-momentum altermagnetic fluctuations. Near the magnetic instability, these fluctuations favor triplet pairing. The leading triplet channel belongs to the two-dimensional Eu representation, which supports two topologically distinct candidate configurations: a chiral state with |C_tot| = 6 and a helical state with a nontrivial Z_2 invariant in class DIII, ν_DIII = 1. Our results establish Fermi-surface evolution as a means to control pairing and point to topological triplet superfluidity in ultracold atoms.",
+   "url": "https://arxiv.org/abs/2612.14288",
+   "pdf": "https://arxiv.org/pdf/2612.14288",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Moiré and 2D",
+    "Triplet and ruthenates",
+    "Topological"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.supr-con",
+    "cond-mat.quant-gas",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.14005",
+   "source": "arXiv",
+   "title": "Excitonic Supersolidity Driven by Quantum Geometry",
+   "authors": [
+    "Wangqian Miao",
+    "Mu-Yang Chen",
+    "Ambuj Jain",
+    "et al."
+   ],
+   "n_authors": 5,
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "category": "cond-mat.mes-hall",
+   "cross_list": true,
+   "abstract": "A supersolid is a quantum crystal that supports superfluid flow. Although realized in ultracold atomic gases after decades of searches in solid helium, this phase remains elusive in electronic materials. Here, we propose a route to excitonic supersolidity in electron-hole bilayers where the electron band carries nontrivial quantum geometry. In a parent dipolar Wigner crystal, this band geometry favors delocalized exciton vacancies that form spontaneously and Bose-condense into a supersolid. The resulting phase has lower energy than the competing uniform exciton condensate and the commensurate dipolar crystal. It retains crystalline order while developing excitonic coherence and positive counterflow superfluid stiffness. We find two distinct supersolids, with condensate quasimomentum at either the Brillouin-zone center Γ or a corner K, where the K supersolid is chiral and carries total angular momentum -ħ. The collective-mode spectrum of the supersolid exhibits three gapless Goldstone modes, in contrast to one in the uniform exciton condensate and two in the parent dipolar Wigner crystal. We suggest dual-gated rhombohedral graphene/transition-metal dichalcogenide bilayers and charge-transfer heterostructures as two classes of candidate experimental platforms. These findings open a route to exploring how coherent defects influence the dynamics and melting of quantum crystals, as ",
+   "url": "https://arxiv.org/abs/2612.14005",
+   "pdf": "https://arxiv.org/pdf/2612.14005",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Moiré and 2D"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.mes-hall",
+    "cond-mat.quant-gas",
+    "cond-mat.str-el",
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.13881",
+   "source": "arXiv",
+   "title": "Exchange dictates the phase diagram of twisted bilayer MoTe2",
+   "authors": [
+    "Lennart Klebl",
+    "Salahudin V. Smailagić",
+    "Ammon Fischer",
+    "et al."
+   ],
+   "n_authors": 7,
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "category": "cond-mat.str-el",
+   "cross_list": true,
+   "abstract": "Transport experiments on twisted bilayer MoTe2 reveal superconductivity near fractional and reentrant integer quantum anomalous Hall states within the first moiré Chern band. Starting from a spin-valley-polarized normal state, we perform functional renormalization group calculations to show that the superconducting and density-wave instabilities in neighboring regions of our phase diagram share a common microscopic origin. The exchange component of the dual-gated Coulomb repulsion enhances particle-hole bond fluctuations that drive a bond order with moiré Kekulé character. Across a range of momentum transfers, these fluctuations also supply the dominant Cooper-channel attraction for topological superconductivity with competing chiral p- and f-wave pairing. The conventional direct-channel random phase approximation misses the bond fluctuations central to this mechanism. At the representative hole filling 2/3, self-consistent Hartree-Fock calculations yield a commensurate Kekulé-Y anomalous Hall crystal, providing a candidate explanation for the nearby reentrant Hall response.",
+   "url": "https://arxiv.org/abs/2612.13881",
+   "pdf": "https://arxiv.org/pdf/2612.13881",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Moiré and 2D",
+    "Topological"
+   ],
+   "kind": "experiment",
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.mtrl-sci",
+    "cond-mat.supr-con"
+   ]
+  },
   {
    "id": "2612.13500",
    "source": "arXiv",
@@ -1399,7 +1521,7 @@
   {
    "id": "2612.02162",
    "source": "arXiv",
-   "title": "Nernst Collapse and Finite Thermopower in a Phase-fluctuating Bose Metal",
+   "title": "Nernst Collapse and Finite Thermopower in the Bose Metal",
    "authors": [
     "Dong Qiu",
     "Qi Feng",
@@ -1408,10 +1530,10 @@
    ],
    "n_authors": 14,
    "date": "2026-12-01",
-   "updated": "2026-12-01",
+   "updated": "2026-12-09",
    "category": "cond-mat.supr-con",
    "cross_list": false,
-   "abstract": "Decoherence in superconducting systems limits device performance and remains central to understanding the pseudogap and anomalous metallicity near quantum criticality. Recent experiments have identified an elusive Bose metal near the superconductor-insulator transition, in which Cooper pairs survives after longrange phase coherence is lost. Yet the responsible decoherence mechanism remains experimentally unresolved because multiple coexisting low-energy excitations can contribute to the resistive response. Here we isolate the decoherence channel of the Bose metal through thermoelectric measurements on nanopatterned YBa2Cu3O6.9 films. Across a broad range of normal state resistance and magnetic field, the Nernst signal collapses upon cooling, breaking the vortex-dominated Nernst-magnetoresistance scaling observed at higher temperatures. The complete transport fingerprint-finite longitudinal resistance and thermopower but vanishing Hall and Nernst responses-consistently rule out mobile vortices, amplitude fluctuations, and pair breaking as the dominated decoherence channel. These findings instead align with phase decoherence driven by temporal phase slips, known as instantons. Our work provides a transport strategy for distinguishing temporal phase fluctuations from vortex dynamics and places strict experimental constraints on microscopic theories of the bosonic anomalous metal.",
+   "abstract": "The Bose metal, in which Cooper pairs diffuse without long-range phase coherence, defies the expectation that bosons either condense or localize at zero temperature. However, the responsible decoherence channel remains unresolved because multiple coexisting low-energy excitations can contribute to metallicity. Here we isolate this channel through thermoelectric measurements on nanopatterned YBa2Cu3O6.9 films. Across a broad range of normal-state resistance and magnetic fields, the Nernst signal collapses upon cooling, breaking the vortex-dominated Nernst-magnetoresistance scaling observed at higher temperatures. The complete transport fingerprint - finite longitudinal resistance and thermopower but vanishing Hall and Nernst responses - consistently rules out mobile vortices, amplitude fluctuations, and pair breaking as the dominant decoherence channel, and instead support phase decoherence in Bose metal driven by quantum phase slips, known as instantons.",
    "url": "https://arxiv.org/abs/2612.02162",
    "pdf": "https://arxiv.org/pdf/2612.02162",
    "journal_ref": "",
@@ -2192,121 +2314,69 @@
    "categories": [
     "cond-mat.supr-con"
    ]
-  },
-  {
-   "id": "2611.37325",
-   "source": "arXiv",
-   "title": "Two-Cooper-pair Josephson junction from Cooper-pair splitting",
-   "authors": [
-    "Pei-Hao Fu",
-    "Luca Chirolli"
-   ],
-   "n_authors": 2,
-   "date": "2026-11-27",
-   "updated": "2026-11-27",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Two-Cooper-pair Josephson junctions are key elements for parity-protected superconducting qubits and for Josephson circuits with tailored harmonics. We propose a device that realizes such a junction via Cooper-pair splitting. Four quantum dots between two superconducting leads sequentially split two Cooper pairs. A first pair of quantum dots operates as a Cooper-pair splitter, effectively suppressing local Andreev reflection, and a second pair of quantum dots operates as a buffer to host the first split pair, allowing a second pair to split. For infinite charging energy U and superconducting gap |Δ| the current is purely sin(2φ), while single-pair corrections ∝sin(φ) scale as 1/U and 1/|Δ|. By threading a magnetic flux through the device and by tuning the asymmetry of the junction, we show that a Josephson diode effect arises, whose efficiency as a function of the flux makes it possible to identify the dominant harmonic of the current, thus providing a diagnostic tool accessible in dc measurements.",
-   "url": "https://arxiv.org/abs/2611.37325",
-   "pdf": "https://arxiv.org/pdf/2611.37325",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Vortices and junctions"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.mes-hall",
-    "cond-mat.str-el"
-   ]
-  },
-  {
-   "id": "2611.36964",
-   "source": "arXiv",
-   "title": "Thermally Reentrant Charge-2e Coherence in a Charge-4e Superconductor",
-   "authors": [
-    "Yan-Guang Yue",
-    "Jie Lou",
-    "Yan Chen"
-   ],
-   "n_authors": 3,
-   "date": "2026-11-27",
-   "updated": "2026-11-27",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Heating can restore Cooper-pair coherence after it has been lost. We find this reversal in a two-dimensional generalized XY model with annealed two-state bond variables. For a range of microscopic parameters, a heating path at fixed couplings passes through two charge-4e regimes separated by a reentrant charge-2e superconducting interval. In the constrained limit, an exact Ising mapping relates recovery to the entropy gained through selective thermal activation of aligned bonds and gives a necessary condition for reentrance. Monte Carlo simulations at finite coupling find restored algebraic charge-2e correlations and scaling compatible with the Ising thermal exponent. The free energy of a system-spanning domain wall is consistent with renewed half-vortex confinement in the reentrant superconducting regime.",
-   "url": "https://arxiv.org/abs/2611.36964",
-   "pdf": "https://arxiv.org/pdf/2611.36964",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Moiré and 2D",
-    "Vortices and junctions"
-   ],
-   "kind": "computation",
-   "categories": [
-    "cond-mat.supr-con"
-   ]
-  },
-  {
-   "id": "2611.36903",
-   "source": "arXiv",
-   "title": "Stationary fluxon properties in the Josephson junction ladder and their compact - non-compact transitions",
-   "authors": [
-    "Andrii O. Prykhodko",
-    "Ivan O. Starodub",
-    "Yaroslav Zolotaryuk"
-   ],
-   "n_authors": 3,
-   "date": "2026-11-27",
-   "updated": "2026-11-27",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Linear stability of stationary fluxons in Josephson junction ladders is investigated. The main focus is on the transition from non-compact fluxons, where the phase distribution is spread along the entire ladder, to compact ones that are localized on only a few junctions. Such compact fluxons cannot exist in a standard parallel array of Josephson junctions, which is described by the well-known discrete sine-Gordon equation (also known as the Frenkel–Kontorova model). By performing a linear stability analysis of the stationary fluxons, we identify the localized mode responsible for transforming a non-compact fluxon into a compact one. The critical anisotropy value at which this transition takes place is computed analytically in the limit of an infinite ladder.",
-   "url": "https://arxiv.org/abs/2611.36903",
-   "pdf": "https://arxiv.org/pdf/2611.36903",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Vortices and junctions"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "nlin.PS"
-   ]
-  },
-  {
-   "id": "2611.36838",
-   "source": "arXiv",
-   "title": "Spin-triplet superconductivity induced by Zeeman fields",
-   "authors": [
-    "Kota Tabata",
-    "Tomoya Sano",
-    "Satoshi Ikegaya",
-    "et al."
-   ],
-   "n_authors": 4,
-   "date": "2026-11-27",
-   "updated": "2026-11-27",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "We study the stability of spin-triplet superconductivity in the presence of Zeeman fields and spin-orbit interactions. The magnetically active potentials induce the subdominant pairing correlations depending on the relative orientations among the three vectors in spin space: a bmd vector of a spin-triplet superconducting state, a Zeeman potential bmV, and a potential representing spin-orbit interaction bmα. Although the induced pairing correlations do not form the pair potential, they affect the stability of the superconducting states. When the three vectors form a nonzero scalar product bmα×bmV·bmd, superconductivity appears at high Zeeman fields. We show that the spin-singlet even-parity Cooper pairs stabilize such Zeeman-field induced superconductivity. The specific heat, the magnetization and the magnetic susceptibility are calculated for the Zeeman-field induced superconducting phase.",
-   "url": "https://arxiv.org/abs/2611.36838",
-   "pdf": "https://arxiv.org/pdf/2611.36838",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Triplet and ruthenates"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.supr-con"
-   ]
   }
  ],
  "journals": [
+  {
+   "id": "10.1038/s41586-026-11385-8",
+   "source": "Nature",
+   "journal": "Nature",
+   "title": "High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure",
+   "authors": [
+    "Yonghun Lee",
+    "Mengnan Wang",
+    "Xin Wei",
+    "et al."
+   ],
+   "n_authors": 10,
+   "date": "2026-12-09",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/s41586-026-11385-8",
+   "doi": "10.1038/s41586-026-11385-8",
+   "topics": [],
+   "kind": ""
+  },
+  {
+   "id": "10.1103/nbwq-sx6g",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "Hydrostatic Pressure-Induced Superconductivity in the Topological Phase of Bi 2 Se 3",
+   "authors": [
+    "Qunfei Zheng",
+    "Jiayang Li",
+    "Lingxiao Zhao",
+    "et al."
+   ],
+   "n_authors": 18,
+   "date": "2026-12-09",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/nbwq-sx6g",
+   "doi": "10.1103/nbwq-sx6g",
+   "topics": [
+    "Topological"
+   ],
+   "kind": ""
+  },
+  {
+   "id": "10.1103/t91v-f54v",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "Emergent spin quantum Hall edge states at the boundary of two-dimensional electron gas proximitized by an s -wave superconductor",
+   "authors": [
+    "M. V. Parfenov",
+    "V. S. Khrapai",
+    "I. S. Burmistrov"
+   ],
+   "n_authors": 3,
+   "date": "2026-12-09",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/t91v-f54v",
+   "doi": "10.1103/t91v-f54v",
+   "topics": [
+    "Moiré and 2D"
+   ],
+   "kind": ""
+  },
   {
    "id": "10.1103/ybwy-f53n",
    "source": "PRL",
@@ -2986,6 +3056,25 @@
    "kind": ""
   },
   {
+   "id": "10.1103/lrhl-j9bt",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
+   "authors": [
+    "Mitsuaki Kawamura",
+    "Takuya Nomoto",
+    "Niklas Witt",
+    "et al."
+   ],
+   "n_authors": 4,
+   "date": "2026-11-03",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/lrhl-j9bt",
+   "doi": "10.1103/lrhl-j9bt",
+   "topics": [],
+   "kind": "computation"
+  },
+  {
    "id": "10.1103/g262-dlhf",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
@@ -3005,25 +3094,6 @@
     "Vortices and junctions"
    ],
    "kind": ""
-  },
-  {
-   "id": "10.1103/lrhl-j9bt",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
-   "authors": [
-    "Mitsuaki Kawamura",
-    "Takuya Nomoto",
-    "Niklas Witt",
-    "et al."
-   ],
-   "n_authors": 4,
-   "date": "2026-11-03",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/lrhl-j9bt",
-   "doi": "10.1103/lrhl-j9bt",
-   "topics": [],
-   "kind": "computation"
   },
   {
    "id": "10.1103/qp2j-p4xh",
@@ -3061,27 +3131,6 @@
    "doi": "10.1038/s41567-026-03504-z",
    "topics": [
     "Heavy fermions"
-   ],
-   "kind": ""
-  },
-  {
-   "id": "10.1103/nbwq-sx6g",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "Hydrostatic pressure-induced superconductivity in the topological phase of Bi 2 Se 3",
-   "authors": [
-    "Qunfei Zheng",
-    "Jiayang Li",
-    "Lingxiao Zhao",
-    "et al."
-   ],
-   "n_authors": 18,
-   "date": "2026-10-26",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/nbwq-sx6g",
-   "doi": "10.1103/nbwq-sx6g",
-   "topics": [
-    "Topological"
    ],
    "kind": ""
   },
@@ -3265,27 +3314,6 @@
    "doi": "10.1103/jkkp-z93h",
    "topics": [],
    "kind": ""
-  },
-  {
-   "id": "10.1103/73y1-qmwg",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "Kink-Boundary-Induced Polarity Revealed by Nonreciprocal Charge Transport in FeTe 0.7 Se 0.3 Superconductor",
-   "authors": [
-    "Shengyao Li",
-    "Ya Deng",
-    "Han Yan",
-    "et al."
-   ],
-   "n_authors": 10,
-   "date": "2026-10-09",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/73y1-qmwg",
-   "doi": "10.1103/73y1-qmwg",
-   "topics": [
-    "Iron-based"
-   ],
-   "kind": "experiment"
   },
   {
    "id": "10.1038/s41567-026-03477-z",
