@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-11T10:57:37+00:00",
+ "updated": "2026-12-12T05:59:01+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -2310,6 +2310,27 @@
  ],
  "journals": [
   {
+   "id": "10.1103/rtml-y4z2",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "Doping-controlled topological phase transition in superconducting Sn/Si(111)",
+   "authors": [
+    "Matthew Bunney",
+    "Lucca Marchetti",
+    "Domenico Di Sante",
+    "et al."
+   ],
+   "n_authors": 5,
+   "date": "2026-12-11",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/rtml-y4z2",
+   "doi": "10.1103/rtml-y4z2",
+   "topics": [
+    "Topological"
+   ],
+   "kind": ""
+  },
+  {
    "id": "10.1103/dt7k-27hr",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
@@ -3285,25 +3306,6 @@
    "abstract": "",
    "url": "https://doi.org/10.1038/s41586-026-11117-y",
    "doi": "10.1038/s41586-026-11117-y",
-   "topics": [],
-   "kind": ""
-  },
-  {
-   "id": "10.1103/7bh1-v73z",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "Energy-resolved afterglow confinement of 0.4 MeV electrons in a 110 GHz superconducting mirror",
-   "authors": [
-    "J. Pizzo",
-    "D. Yakovlev",
-    "J. K. Anderson",
-    "et al."
-   ],
-   "n_authors": 12,
-   "date": "2026-10-14",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/7bh1-v73z",
-   "doi": "10.1103/7bh1-v73z",
    "topics": [],
    "kind": ""
   },
@@ -4389,30 +4391,20 @@
     "Vortices and junctions"
    ],
    "kind": ""
-  },
-  {
-   "id": "10.1038/s41535-026-00913-4",
-   "source": "npj Quantum Mater.",
-   "journal": "npj Quantum Materials",
-   "title": "Mirror-selective quasiparticle interference in bilayer nickelate superconductor",
-   "authors": [
-    "Zhongyi Zhang",
-    "Jun Zhan",
-    "Congcong Le",
-    "et al."
-   ],
-   "n_authors": 6,
-   "date": "2026-07-14",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/s41535-026-00913-4",
-   "doi": "10.1038/s41535-026-00913-4",
-   "topics": [
-    "Nickelates"
-   ],
-   "kind": ""
   }
  ],
  "news": [
+  {
+   "id": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+   "source": "Phys.org",
+   "title": "Pressure pushes nickelate superconductivity close to liquid nitrogen's boiling point",
+   "date": "2026-12-11",
+   "summary": "Nickel oxide, or nickelate, works very well under pressure. A team including researchers from Stanford and SLAC National Accelerator Laboratory applied a huge amount of pressure to an ultrathin film of nickelate to enhance its superconductivity. They used two diamonds to…",
+   "url": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+   "topics": [
+    "Nickelates"
+   ]
+  },
   {
    "id": "https://phys.org/news/2026-12-random-thermal-fluctuations-superconductivity-theoretical.html",
    "source": "Phys.org",
