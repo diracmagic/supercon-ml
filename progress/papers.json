@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-14T05:45:06+00:00",
+ "updated": "2026-12-15T02:11:21+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -64,6 +64,66 @@
   "arXiv AI"
  ],
  "arxiv": [
+  {
+   "id": "2612.19532",
+   "source": "arXiv",
+   "title": "Field-direction dependent quasiparticle excitations originating from the gap anisotropy in the Kagome superconductor CsV3Sb5",
+   "authors": [
+    "Keito Obata",
+    "Kazumi Fukushima",
+    "Soichiro Yamane",
+    "et al."
+   ],
+   "n_authors": 9,
+   "date": "2026-12-12",
+   "updated": "2026-12-12",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "Bulk-sensitive thermodynamic investigation of superconducting (SC) gap anisotropies via detection of magnetic-field-induced quasiparticles is of fundamental importance, providing gap-structure information free from extrinsic origins such as surface contribution or impurity effects. Here, superconducting gap anisotropy of the Kagome material CsV3Sb5 has been investigated based on magnetic-field-angle-resolved calorimetry performed under accurate two-axis field direction control. We succeeded in observing six-fold oscillation in the in-plane field-angle dependence of the specific heat in the superconducting state. Detailed investigations of the field and temperature dependences of the oscillation amplitude and sign reveal that this oscillation originates from node-like gap anisotropy. This marks the first observation of the specific-heat oscillation due to nodal quasiparticles of hexagonal superconductors. These results indicate highly anisotropic bulk SC gap, at least, on the vanadium electron bands with heavy effective mass. The gap anisotropy provides strong constraints on recent active debates on the mechanism of the highly unconventional superconductivity in CsV3Sb5.",
+   "url": "https://arxiv.org/abs/2612.19532",
+   "pdf": "https://arxiv.org/pdf/2612.19532",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Kagome",
+    "Electron–phonon"
+   ],
+   "kind": "experiment",
+   "categories": [
+    "cond-mat.supr-con",
+    "cond-mat.mtrl-sci",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.19461",
+   "source": "arXiv",
+   "title": "Screening of the Out-of-Plane Coulomb Repulsion by Strong Correlations and Robustness of Superconductivity in Bilayer Nickelates",
+   "authors": [
+    "Luciano Zinni",
+    "Jun Zhan",
+    "Matías Bejas",
+    "et al."
+   ],
+   "n_authors": 6,
+   "date": "2026-12-11",
+   "updated": "2026-12-11",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "In bilayer nickelates, the relevance of electronic correlations is widely accepted. The basic building block of these materials is the bilayer unit, and the out-of-plane spin exchange J⊥ is expected to play an important role in the pairing. However, the inevitable out-of-plane Coulomb repulsion V⊥ –- which acts along the same bonds as J⊥ and directly opposes this pairing –- has received much less attention. Here, we address how strong correlations influence J⊥-driven superconductivity in the presence of V⊥. To this end, we study the minimal bilayer t-J⊥-V⊥ model in a large-N expansion, which implements the local no-double-occupancy constraint and systematically includes fluctuations beyond mean field. At the mean-field level, the s± superconductivity induced by J⊥ is destroyed already at V⊥=J⊥. Beyond mean field, the fluctuations enforcing the local constraint strongly screen V⊥ in the pairing channel and make superconductivity robust, so that at quarter-filling, the case relevant for bilayer nickelates, it survives up to V⊥≃5J⊥. This screening persists over a broad doping range. Other pairing symmetries, s₊₊ and dₓ₂₋y₂, become leading only close to the charge instability driven by V⊥. Our results indicate that strong correlations protect s± superconductivity against the out-of-plane Coulomb repulsion, and give support to multiorbital descriptions of bilayer nickelates that neg",
+   "url": "https://arxiv.org/abs/2612.19461",
+   "pdf": "https://arxiv.org/pdf/2612.19461",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Nickelates"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.supr-con",
+    "cond-mat.str-el"
+   ]
+  },
   {
    "id": "2612.18941",
    "source": "arXiv",
@@ -2247,64 +2307,45 @@
     "cond-mat.str-el",
     "cond-mat.supr-con"
    ]
-  },
-  {
-   "id": "2612.01041",
-   "source": "arXiv",
-   "title": "Radiative Exchange between Conduction and Core Electrons of 2 Heavy Element: A Paring Source for Cuprate Superconductivity",
-   "authors": [
-    "Yong-Cong Chen",
-    "Anthony J. Leggett",
-    "Bo Song",
-    "et al."
-   ],
-   "n_authors": 5,
-   "date": "2026-12-01",
-   "updated": "2026-12-01",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Radiative exchange between outer electrons of a heavy element and their inner-shell counter part is investigated for the origin of pairing force in cuprate superconductivity (CS). One-photon exchange gives rise to spin-orbit coupling with an inverse sign. Two-photon process that involves two atoms at a distance induces current-current attraction when a pair of conduction electrons exchange their states with respect to their local nuclei. In CS materials, the effects can exert on the in-plane itinerant electrons (holes) from the heavy-element ions atop of the O2-squares. The self-interaction of the one-particle term explains a novel spin-momentum locking property, while the two-body attraction, mediated by relativistic core electrons, provides the paring source for Cooper pairs. Our analyses lead to a variety of CS properties, across a range of spectra, and explicit BCS-like wavefunction and gap equation for the strong correlated system. On the level of atomic physics, the calculations point to new mechanism of attraction between two close-shell atoms/icons and new channel of resonance energy transfer over long distance. Their verification may reaffirm this seemly \"exotic\" origin of superconductivity.",
-   "url": "https://arxiv.org/abs/2612.01041",
-   "pdf": "https://arxiv.org/pdf/2612.01041",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Cuprates"
-   ],
-   "kind": "",
-   "categories": [
-    "cond-mat.supr-con"
-   ]
-  },
-  {
-   "id": "2612.00569",
-   "source": "arXiv",
-   "title": "Exponential Thickness Scaling of Electrical Transport Under Extreme Confinement: Implications for Ultrathin MoSi Devices",
-   "authors": [
-    "Alessio Zaccone"
-   ],
-   "n_authors": 1,
-   "date": "2026-11-30",
-   "updated": "2026-11-30",
-   "category": "cond-mat.mes-hall",
-   "cross_list": true,
-   "abstract": "Electrical resistance in nanometric conductors can increase more rapidly than the geometric inverse-thickness law or conventional surface-scattering models suggest. We examine whether an inverse-square-root exponential factor, previously developed for confined semiconductor transport, provides a useful common description of the resistance upturn in ultrathin amorphous MoSi films relevant to superconducting nanowire devices. A reciprocal-space state-counting model gives a confinement-induced energy scale proportional to the inverse square root of thickness; an additional activated-carrier assumption yields exponential resistivity for semiconductors, but not automatically for degenerate metals. Reanalysis of publicly available room-temperature MoSi measurements on three substrates gives a shared smooth-crossover fit with exponent coefficient C = 6.19 nm^(1/2) and crossover thickness d_c = 1.66 nm. The fit reduces the logarithmic residual relative to geometric and power-law descriptions. However, a smooth exponential in inverse thickness fits almost equally well, so the particular exponent is not identified by these data alone. We introduce a dimensionless resistance penalty and local scaling exponent to quantify device implications, while distinguishing normal-state transport from superconducting kinetic-inductance predictions. Comparisons with previously published Si and Au resu",
-   "url": "https://arxiv.org/abs/2612.00569",
-   "pdf": "https://arxiv.org/pdf/2612.00569",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.mes-hall",
-    "cond-mat.dis-nn",
-    "cond-mat.supr-con",
-    "physics.app-ph",
-    "quant-ph"
-   ]
   }
  ],
  "journals": [
+  {
+   "id": "10.1103/qyf6-n25z",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "High-Temperature η -Pairing Superconductivity in the Photodoped Hubbard Model",
+   "authors": [
+    "Lei Geng",
+    "Kanghyeon Kim",
+    "Aaram J. Kim",
+    "et al."
+   ],
+   "n_authors": 4,
+   "date": "2026-12-14",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/qyf6-n25z",
+   "doi": "10.1103/qyf6-n25z",
+   "topics": [],
+   "kind": "theory"
+  },
+  {
+   "id": "10.1103/syf4-2hgz",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "Quadratic Pair-Breaking Absorption Edge from Anderson Localization in a Superconducting Wire",
+   "authors": [
+    "Bahruz Suleymanli",
+    "B. Tanatar"
+   ],
+   "n_authors": 2,
+   "date": "2026-12-14",
+   "abstract": "In superconducting nanowires, the dissipative response to microwave radiation governs quasiparticle relaxation and loss, yet standard theories of superconducting electrodynamics average over impurities and lose the quantum interference…",
+   "url": "https://doi.org/10.1103/syf4-2hgz",
+   "doi": "10.1103/syf4-2hgz",
+   "topics": [],
+   "kind": "theory"
+  },
   {
    "id": "10.1103/rtml-y4z2",
    "source": "PRL",
@@ -2785,23 +2826,6 @@
    "kind": ""
   },
   {
-   "id": "10.1103/syf4-2hgz",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "Quadratic pair-breaking absorption edge from Anderson localization in a superconducting wire",
-   "authors": [
-    "Bahruz Suleymanli",
-    "B. Tanatar"
-   ],
-   "n_authors": 2,
-   "date": "2026-11-20",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/syf4-2hgz",
-   "doi": "10.1103/syf4-2hgz",
-   "topics": [],
-   "kind": ""
-  },
-  {
    "id": "10.1103/b884-4h1s",
    "source": "PRX",
    "journal": "Phys. Rev. X",
@@ -2864,25 +2888,6 @@
     "Nickelates"
    ],
    "kind": ""
-  },
-  {
-   "id": "10.1103/qyf6-n25z",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "High-temperature η -pairing superconductivity in the photodoped Hubbard model",
-   "authors": [
-    "Lei Geng",
-    "Kanghyeon Kim",
-    "Aaram J. Kim",
-    "et al."
-   ],
-   "n_authors": 4,
-   "date": "2026-11-18",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/qyf6-n25z",
-   "doi": "10.1103/qyf6-n25z",
-   "topics": [],
-   "kind": "theory"
   },
   {
    "id": "10.1038/s41467-026-78019-5",
@@ -4345,27 +4350,6 @@
     "Vortices and junctions"
    ],
    "kind": "experiment"
-  },
-  {
-   "id": "10.1038/s41467-026-75301-4",
-   "source": "Nat. Commun.",
-   "journal": "Nature Communications",
-   "title": "Coexistence of high temperature superconductivity and antiferromagnetic order in a cuprate with multiple hole Fermi pockets",
-   "authors": [
-    "Xiangyu Luo",
-    "Yinghao Li",
-    "Hao Chen",
-    "et al."
-   ],
-   "n_authors": 26,
-   "date": "2026-07-17",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/s41467-026-75301-4",
-   "doi": "10.1038/s41467-026-75301-4",
-   "topics": [
-    "Cuprates"
-   ],
-   "kind": ""
   }
  ],
  "news": [
@@ -5050,38 +5034,6 @@
     "quant-ph"
    ],
    "kind_of": "paper"
-  },
-  {
-   "id": "2608.10428",
-   "source": "arXiv",
-   "title": "Quadrupolar phase transition in superconducting lanthanum hydride",
-   "authors": [
-    "Abhishek Raghav",
-    "Kousuke Nakano",
-    "Marco Cherubini",
-    "et al."
-   ],
-   "n_authors": 5,
-   "date": "2026-08-11",
-   "updated": "2026-08-11",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Lanthanum hydride (LaH₁₀) has been widely studied for its high superconducting critical temperature of 250 K at about 170 GPa pressure. Although the structural Rbar3m-to-Fmbar3m transition under pressure connected to the emergence of the superconducting phase in this material is broadly understood, the detailed characterization of its nature and its order parameter are still missing. By applying the cluster multipole moment analysis to the hydrogen sublattice, we reveal that this transition is triggered by a quadrupolar T₂g order parameter, and we provide evidence for its weak first-order nature. By performing path integral molecular dynamics coupled to a message-passing atomic cluster expansion (MACE) neural network potential, trained on Perdew-Burke-Ernzerhof (PBE) density functional theory configurations, we show that the collapse of the order parameter at the transition is simultaneously associated with the discontinuous softening of the optical T₂g phonons. Their symmetry lets them carry a non-negligible electron-phonon coupling in LaH₁₀, while the weak first-order nature of the transition makes them soft. The presence of structural instabilities with low-frequency quadrupolar distortions can be a key ingredient to enhance superconductivity in superhydrides and provides guidance for the discovery of new high-Tc superconductors in hydrogen-rich compounds.",
-   "url": "https://arxiv.org/abs/2608.10428",
-   "pdf": "https://arxiv.org/pdf/2608.10428",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Hydrides",
-    "Electron–phonon",
-    "AI and data"
-   ],
-   "kind": "computation",
-   "categories": [
-    "cond-mat.supr-con"
-   ],
-   "kind_of": "paper",
-   "ai_kind": "prediction"
   }
  ]
 }
