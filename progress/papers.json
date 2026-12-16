@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-15T23:27:57+00:00",
+ "updated": "2026-12-16T11:53:01+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -47,7 +47,6 @@
   ]
  },
  "sources_ok": [
-  "arXiv",
   "Nature",
   "Science",
   "PRL",
@@ -60,8 +59,7 @@
   "Phys.org",
   "Physics World",
   "APS Physics",
-  "Quanta Magazine",
-  "arXiv AI"
+  "Quanta Magazine"
  ],
  "arxiv": [
   {
@@ -2330,6 +2328,25 @@
  ],
  "journals": [
   {
+   "id": "10.1038/s41563-026-02819-9",
+   "source": "Nat. Mater.",
+   "journal": "Nature Materials",
+   "title": "Electron-affinity difference distributions as an organizing principle for superconductivity and the discovery of PtPb3Bi",
+   "authors": [
+    "Omri Lesser",
+    "Yanjun Liu",
+    "Natalie Maus",
+    "et al."
+   ],
+   "n_authors": 14,
+   "date": "2026-12-16",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/s41563-026-02819-9",
+   "doi": "10.1038/s41563-026-02819-9",
+   "topics": [],
+   "kind": ""
+  },
+  {
    "id": "10.1103/d6qk-lxyc",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
@@ -4348,30 +4365,20 @@
     "Nickelates"
    ],
    "kind": "experiment"
-  },
-  {
-   "id": "10.1038/s41467-026-75567-8",
-   "source": "Nat. Commun.",
-   "journal": "Nature Communications",
-   "title": "Imaging of gate-controlled suppression of superconductivity via the Meissner effect",
-   "authors": [
-    "K. J. Knapp",
-    "U. Ognjanović",
-    "P. J. Scheidegger",
-    "et al."
-   ],
-   "n_authors": 8,
-   "date": "2026-07-18",
-   "abstract": "It was recently discovered that supercurrents flowing through thin superconducting nanowires can be quenched by applying a gate voltage to a nearby gate electrode.",
-   "url": "https://doi.org/10.1038/s41467-026-75567-8",
-   "doi": "10.1038/s41467-026-75567-8",
-   "topics": [
-    "Vortices and junctions"
-   ],
-   "kind": "experiment"
   }
  ],
  "news": [
+  {
+   "id": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+   "source": "Phys.org",
+   "title": "Chemical clue leads custom AI model to new family of superconductors",
+   "date": "2026-12-16",
+   "summary": "After more than a century of experiments in superconductivity, physicists still have no general rule for knowing how cold any given crystal must be before electricity can flow through it without resistance—or whether the crystal will reach that state at all. Now, a…",
+   "url": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+   "topics": [
+    "AI and data"
+   ]
+  },
   {
    "id": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
    "source": "Phys.org",
@@ -4488,6 +4495,19 @@
   }
  ],
  "ai": [
+  {
+   "id": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+   "source": "Phys.org",
+   "title": "Chemical clue leads custom AI model to new family of superconductors",
+   "date": "2026-12-16",
+   "summary": "After more than a century of experiments in superconductivity, physicists still have no general rule for knowing how cold any given crystal must be before electricity can flow through it without resistance—or whether the crystal will reach that state at all. Now, a…",
+   "url": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+   "topics": [
+    "AI and data"
+   ],
+   "kind_of": "news",
+   "ai_kind": "prediction"
+  },
   {
    "id": "2612.18175",
    "source": "arXiv",
