@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-17T17:58:36+00:00",
+ "updated": "2026-12-17T22:15:56+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -2340,6 +2340,113 @@
  ],
  "journals": [
   {
+   "id": "10.1126/science.adw7532",
+   "source": "Science",
+   "journal": "Science",
+   "title": "Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators",
+   "authors": [
+    "Fan Xu",
+    "Zheng Sun",
+    "Jiayi Li",
+    "et al."
+   ],
+   "n_authors": 21,
+   "date": "2026-12-17",
+   "abstract": "Two-dimensional moiré Chern bands provide a highly tunable platform for exploring a variety of many-body quantum phases.",
+   "url": "https://doi.org/10.1126/science.adw7532",
+   "doi": "10.1126/science.adw7532",
+   "topics": [
+    "Moiré and 2D",
+    "Topological"
+   ],
+   "kind": "experiment"
+  },
+  {
+   "id": "10.1126/science.adx9157",
+   "source": "Science",
+   "journal": "Science",
+   "title": "Direct real-space imaging of sign-reversal superconducting state by scanning Josephson tunneling",
+   "authors": [
+    "Tianheng Wei",
+    "Yanzhao Liu",
+    "Wei Ren",
+    "et al."
+   ],
+   "n_authors": 6,
+   "date": "2026-12-17",
+   "abstract": "In iron-based superconductors, the phase-sensitive experiments traditionally used to determine the pairing symmetry in high-temperature (high- T c ) superconductors have faced setbacks because of the complexity of pairing symmetry in…",
+   "url": "https://doi.org/10.1126/science.adx9157",
+   "doi": "10.1126/science.adx9157",
+   "topics": [
+    "Iron-based",
+    "Moiré and 2D",
+    "Electron–phonon"
+   ],
+   "kind": "experiment"
+  },
+  {
+   "id": "10.1103/xtkg-zqzg",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "Tip-Tuned Renormalization-Group Spectroscopy Unmasks a False-Positive Topological Superconducting Vortex",
+   "authors": [
+    "Zhenhua Zhu",
+    "Qun Zhu",
+    "Yong-Wei Wang",
+    "et al."
+   ],
+   "n_authors": 9,
+   "date": "2026-12-17",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/xtkg-zqzg",
+   "doi": "10.1103/xtkg-zqzg",
+   "topics": [
+    "Topological",
+    "Vortices and junctions"
+   ],
+   "kind": "experiment"
+  },
+  {
+   "id": "10.1103/z7y8-7yjb",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "Strain-induced helical superconductivity and the zero-field diode effect",
+   "authors": [
+    "Raigo Nagashima",
+    "Jörg Schmalian"
+   ],
+   "n_authors": 2,
+   "date": "2026-12-17",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/z7y8-7yjb",
+   "doi": "10.1103/z7y8-7yjb",
+   "topics": [
+    "Vortices and junctions"
+   ],
+   "kind": ""
+  },
+  {
+   "id": "10.1103/3ks4-64cq",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "AI-Accelerated Metallized σ -Bonding Screening for Discovering Phonon-Mediated Superconductors",
+   "authors": [
+    "Zechen Tang",
+    "Wen-Han Dong",
+    "Baochun Wu",
+    "et al."
+   ],
+   "n_authors": 14,
+   "date": "2026-12-17",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/3ks4-64cq",
+   "doi": "10.1103/3ks4-64cq",
+   "topics": [
+    "Electron–phonon"
+   ],
+   "kind": ""
+  },
+  {
    "id": "10.1103/cbqq-pvny",
    "source": "PRX",
    "journal": "Phys. Rev. X",
@@ -2947,49 +3054,6 @@
    "kind": "experiment"
   },
   {
-   "id": "10.1103/xtkg-zqzg",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "Tip-tuned renormalization-group spectroscopy unmasks a false-positive topological superconducting vortex",
-   "authors": [
-    "Zhenhua Zhu",
-    "Qun Zhu",
-    "Yong-Wei Wang",
-    "et al."
-   ],
-   "n_authors": 9,
-   "date": "2026-11-24",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/xtkg-zqzg",
-   "doi": "10.1103/xtkg-zqzg",
-   "topics": [
-    "Topological",
-    "Vortices and junctions"
-   ],
-   "kind": "experiment"
-  },
-  {
-   "id": "10.1103/3ks4-64cq",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "AI-accelerated metallized σ -bonding screening for discovering phonon-mediated superconductors",
-   "authors": [
-    "Zechen Tang",
-    "Wen-Han Dong",
-    "Baochun Wu",
-    "et al."
-   ],
-   "n_authors": 14,
-   "date": "2026-11-24",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/3ks4-64cq",
-   "doi": "10.1103/3ks4-64cq",
-   "topics": [
-    "Electron–phonon"
-   ],
-   "kind": ""
-  },
-  {
    "id": "10.1103/gd1k-s125",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
@@ -3348,24 +3412,6 @@
    "topics": [
     "Vortices and junctions"
    ],
-   "kind": ""
-  },
-  {
-   "id": "10.1103/qp2j-p4xh",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "Phonon-driven nodal surface superconductivity of Fermi arcs",
-   "authors": [
-    "Francesco Buccheri",
-    "Alessandro De Martino",
-    "Jeroen van den Brink"
-   ],
-   "n_authors": 3,
-   "date": "2026-11-03",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/qp2j-p4xh",
-   "doi": "10.1103/qp2j-p4xh",
-   "topics": [],
    "kind": ""
   },
   {
@@ -4701,6 +4747,29 @@
  ],
  "ai": [
   {
+   "id": "10.1103/3ks4-64cq",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "AI-Accelerated Metallized σ -Bonding Screening for Discovering Phonon-Mediated Superconductors",
+   "authors": [
+    "Zechen Tang",
+    "Wen-Han Dong",
+    "Baochun Wu",
+    "et al."
+   ],
+   "n_authors": 14,
+   "date": "2026-12-17",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/3ks4-64cq",
+   "doi": "10.1103/3ks4-64cq",
+   "topics": [
+    "Electron–phonon"
+   ],
+   "kind": "",
+   "kind_of": "paper",
+   "ai_kind": "prediction"
+  },
+  {
    "id": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
    "source": "Phys.org",
    "title": "Chemical clue leads custom AI model to new family of superconductors",
@@ -4800,29 +4869,6 @@
    ],
    "kind_of": "paper",
    "ai_kind": "experiment"
-  },
-  {
-   "id": "10.1103/3ks4-64cq",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "AI-accelerated metallized σ -bonding screening for discovering phonon-mediated superconductors",
-   "authors": [
-    "Zechen Tang",
-    "Wen-Han Dong",
-    "Baochun Wu",
-    "et al."
-   ],
-   "n_authors": 14,
-   "date": "2026-11-24",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/3ks4-64cq",
-   "doi": "10.1103/3ks4-64cq",
-   "topics": [
-    "Electron–phonon"
-   ],
-   "kind": "",
-   "kind_of": "paper",
-   "ai_kind": "prediction"
   },
   {
    "id": "2611.29445",
