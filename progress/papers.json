@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-21T21:11:07+00:00",
+ "updated": "2026-12-22T02:45:55+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -64,6 +64,32 @@
   "arXiv AI"
  ],
  "arxiv": [
+  {
+   "id": "2612.31485",
+   "source": "arXiv",
+   "title": "How can a clean multilayer quantum system become an anomalous metal?",
+   "authors": [
+    "Dmitry Zverevich",
+    "Cyprian Lewandowski"
+   ],
+   "n_authors": 2,
+   "date": "2026-12-18",
+   "updated": "2026-12-18",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "An anomalous metal undergoes a sharp superconducting transition but retains finite resistance. In thin films, the residual resistance is usually attributed to disorder-generated superconducting islands coupled through a dissipative metal. Yet, it also appears in clean eight-layer rhombohedral graphene, where two neighboring gate-tuned pockets have similar transition temperatures but sharply different resistive, critical-field, and critical-current scales. In this work, we put forward the idea that a clean two-dimensional metal near a first-order boundary between two electronic phases can generate its own “granularity,” a mixture of the two phases in which one pairs and the other remains a gapless bath. We apply this idea to rhombohedral graphene by mapping the system onto an effective granular-superconductor model and find that it qualitatively accounts for the separation of pairing and phase coherence, the resistance plateau, and the distinct magnetic-field and current responses observed experimentally. As a result, the same mapping then produces an estimate of the temperature below which experiments on rhombohedral graphene can determine whether the anomalous metal is in a finite-temperature regime or a zero-temperature state.",
+   "url": "https://arxiv.org/abs/2612.31485",
+   "pdf": "https://arxiv.org/pdf/2612.31485",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Moiré and 2D"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.supr-con"
+   ]
+  },
   {
    "id": "2612.31256",
    "source": "arXiv",
@@ -2291,34 +2317,6 @@
    "categories": [
     "cond-mat.supr-con"
    ]
-  },
-  {
-   "id": "2612.16301",
-   "source": "arXiv",
-   "title": "Orientation-dependent interfacial ferroelectricity coupled to superconductivity at LaAlO3/KTaO3 interfaces",
-   "authors": [
-    "M. D. Dong",
-    "M. Qin",
-    "J. D. Xu",
-    "et al."
-   ],
-   "n_authors": 9,
-   "date": "2026-12-10",
-   "updated": "2026-12-10",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "The coexistence and coupling of ferroelectricity and superconductivity may give rise to superconducting states with broken inversion symmetry, while the softening of polar optical phonon modes may enhance electron-phonon coupling and thereby promote superconductivity. Here, we report evidence for electric polarization in both LaAlO3/KTaO3(110) [LAO/KTO(110)] and LAO/KTO(111) interfaces, revealed by second-harmonic generation (SHG), piezoresponse force microscopy (PFM), and scanning transmission electron microscopy (STEM). More importantly, the polarization can be switched by a local electric field applied through the PFM tip, accompanied by a simultaneous hysteretic modulation of the electrical resistance. These observations are consistent with the presence of ferroelectric order at the LAO/KTO(110) and LAO/KTO(111) interfaces. In contrast, LAO/KTO(100) exhibits only a weak SHG signal and no detectable polarization switching under the same conditions, suggesting that its SHG response likely originates from interfacial inversion-symmetry breaking rather than ferroelectricity. The striking orientation dependence of ferroelectricity mirrors that of interfacial superconductivity, which emerges in LAO/KTO(110) and LAO/KTO(111) but remains undetected in LAO/KTO(100), suggesting an intimate connection between ferroelectricity and superconductivity at KTaO3 interfaces.",
-   "url": "https://arxiv.org/abs/2612.16301",
-   "pdf": "https://arxiv.org/pdf/2612.16301",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Electron–phonon"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.supr-con"
-   ]
   }
  ],
  "journals": [
@@ -3358,25 +3356,6 @@
    "kind": ""
   },
   {
-   "id": "10.1103/lrhl-j9bt",
-   "source": "PRL",
-   "journal": "Phys. Rev. Lett.",
-   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
-   "authors": [
-    "Mitsuaki Kawamura",
-    "Takuya Nomoto",
-    "Niklas Witt",
-    "et al."
-   ],
-   "n_authors": 4,
-   "date": "2026-11-03",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/lrhl-j9bt",
-   "doi": "10.1103/lrhl-j9bt",
-   "topics": [],
-   "kind": "computation"
-  },
-  {
    "id": "10.1103/g262-dlhf",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
@@ -3396,6 +3375,25 @@
     "Vortices and junctions"
    ],
    "kind": ""
+  },
+  {
+   "id": "10.1103/lrhl-j9bt",
+   "source": "PRL",
+   "journal": "Phys. Rev. Lett.",
+   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
+   "authors": [
+    "Mitsuaki Kawamura",
+    "Takuya Nomoto",
+    "Niklas Witt",
+    "et al."
+   ],
+   "n_authors": 4,
+   "date": "2026-11-03",
+   "abstract": "",
+   "url": "https://doi.org/10.1103/lrhl-j9bt",
+   "doi": "10.1103/lrhl-j9bt",
+   "topics": [],
+   "kind": "computation"
   },
   {
    "id": "10.1038/s41567-026-03504-z",
@@ -4457,48 +4455,6 @@
     "Kagome"
    ],
    "kind": "theory"
-  },
-  {
-   "id": "10.1103/466c-8sl4",
-   "source": "PRX",
-   "journal": "Phys. Rev. X",
-   "title": "Three-Dimensional Electronic Structures in Superconducting Ruddlesden-Popper Bilayer Nickelate Films",
-   "authors": [
-    "Yueying Li",
-    "Lizhi Xu",
-    "Wei Lv",
-    "et al."
-   ],
-   "n_authors": 16,
-   "date": "2026-07-24",
-   "abstract": "Beyond the quasi-two-dimensional (2D) paradigm of cuprates, the role of the third dimension of the Ruddlesden-Popper bilayer nickelates is essential to decoding their superconducting mechanism.",
-   "url": "https://doi.org/10.1103/466c-8sl4",
-   "doi": "10.1103/466c-8sl4",
-   "topics": [
-    "Cuprates",
-    "Nickelates",
-    "Moiré and 2D"
-   ],
-   "kind": "experiment"
-  },
-  {
-   "id": "10.1038/s41467-026-75929-2",
-   "source": "Nat. Commun.",
-   "journal": "Nature Communications",
-   "title": "Synthesis of ZIF-62 Glass and Solid-state Lithium Superconductor Composite Membranes for Electrodialytic Lithium Extraction",
-   "authors": [
-    "Liang Feng",
-    "Shuhao An",
-    "Xin Wang",
-    "et al."
-   ],
-   "n_authors": 10,
-   "date": "2026-07-24",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/s41467-026-75929-2",
-   "doi": "10.1038/s41467-026-75929-2",
-   "topics": [],
-   "kind": "experiment"
   }
  ],
  "news": [
