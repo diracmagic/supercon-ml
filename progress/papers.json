@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-25T01:28:28+00:00",
+ "updated": "2026-12-25T10:49:08+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -64,6 +64,142 @@
   "arXiv AI"
  ],
  "arxiv": [
+  {
+   "id": "2612.41027",
+   "source": "arXiv",
+   "title": "Thermoelectric Transport and Fano Resonance in a Quantum Dot Coupled to Majorana Zero Modes",
+   "authors": [
+    "Wei Wang",
+    "Zhen-Gang Zhu",
+    "Gang Su"
+   ],
+   "n_authors": 3,
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "category": "cond-mat.mes-hall",
+   "cross_list": true,
+   "abstract": "We systematically investigate the charge and thermoelectric transport properties of a single-level quantum dot coupled to Majorana zero modes and a finite Kitaev chain using the nonequilibrium Green's function formalism. By comparing the effective Majorana model with the microscopic Kitaev chain model, we examine the effects of Majorana hybridization, magnetic flux phase, and quantum dot energy level on the conductance and Seebeck coefficient. We find that the coupling of quantum dot and Majorana zero modes gives rise to a pronounced low energy conductance antiresonance and anomalous Seebeck responses, while a finite coupling between the two MZMs introduces additional Fano interference structures. In the topologically nontrivial phase of the Kitaev chain, similar transport features emerge, whereas the topologically trivial phase exhibits relatively smooth resonance behavior. Furthermore, we demonstrate that shifting the quantum dot energy level modifies the conventional resonance position, while the Majorana related anomalous features remain concentrated near zero energy. When a finite coupling between the two Majorana zero modes is introduced, characteristic Fano interference structures emerge, with their resonance positions determined by the Majorana overlap energy and their lineshapes modulated by the magnetic flux phase. In particular, the phase dependent interference term ",
+   "url": "https://arxiv.org/abs/2612.41027",
+   "pdf": "https://arxiv.org/pdf/2612.41027",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Topological"
+   ],
+   "kind": "experiment",
+   "categories": [
+    "cond-mat.mes-hall",
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.40785",
+   "source": "arXiv",
+   "title": "Magnetic exchange and moment stability in FeO: Orbital contributions and carrier occupation",
+   "authors": [
+    "Shiya Chen",
+    "Yang Sun",
+    "Vladimir Antropov"
+   ],
+   "n_authors": 3,
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "Iron vacancies introduce holes into FeO, yet the low-energy neutron spectrum changes little with Fe deficiency. We calculate how the distribution of these holes affects magnetic exchange. We rotate the exchange fields and calculate the inverse spin susceptibility for three LDA+U Hamiltonians without spin–orbit coupling. In the Quantum ESPRESSO (QE) Wannier model, holes in minority-spin t₂g states favor ferromagnetic alignment of second neighbors. At 0.10 hole per Fe this contribution nearly cancels the antiferromagnetic eg superexchange on cooling to zero electronic temperature. At 100 K the exchange obtained by field rotation changes sign near 0.11–0.12 hole per Fe in QE, OpenMX and VASP. The calculated susceptibilities, with local interactions fitted to a uniform rotation, predict that antiferromagnetic order becomes unstable at a lower hole concentration. Large Fe moments survive. Localizing the holes near a vacancy restores stability in the QE model but leaves the antiferromagnetic exchange too strong. Neither distribution of holes accounts for both the measured exchange and its weak dependence on composition.",
+   "url": "https://arxiv.org/abs/2612.40785",
+   "pdf": "https://arxiv.org/pdf/2612.40785",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.40134",
+   "source": "arXiv",
+   "title": "Weak pairing from altermagnetic spin fluctuations in compressed MnB₄",
+   "authors": [
+    "Shiya Chen",
+    "Yang Sun",
+    "Vladimir Antropov"
+   ],
+   "n_authors": 3,
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "Superconductivity of MnB₄ under pressure, and a possible superconducting state of CrB₄ at ambient pressure, have been attributed to altermagnetic spin fluctuations. These proposals identify the favored gap symmetry for an interaction whose strength is left open. We estimate this strength for MnB₄. The spin susceptibility of the four Mn sites is calculated from the nonmagnetic band structure, the local spin interaction is fixed by the self-consistent response to a staggered field, and the linearized gap equation is solved with the momentum and frequency dependence of the interaction. At 14 K the leading eigenvalue is 0.02 for the relaxed structure and 0.12 for a structure with a longer Mn-Mn bond, for which the electron-phonon interaction alone has been reported to account for the measured transition temperature. A superconducting transition at 14 K by this mechanism would require an interaction within about 1% of the value at which the paramagnetic state becomes unstable. The staggered static response at the zone center comes mostly from interband transitions above 1 eV. The low-energy fluctuations near the zone center are predominantly in phase on the two Mn dimers and oppose the sign-changing singlet gap. Spin fluctuations alone therefore do not explain the superconductivity of MnB₄. We indicate which parts of this test remain to be made for CrB₄.",
+   "url": "https://arxiv.org/abs/2612.40134",
+   "pdf": "https://arxiv.org/pdf/2612.40134",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Electron–phonon"
+   ],
+   "kind": "experiment",
+   "categories": [
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.40089",
+   "source": "arXiv",
+   "title": "High-Tc Superfluidity of Repulsive Multicomponent Fermions in Optical Lattices",
+   "authors": [
+    "Chan Lin",
+    "Qing Sun",
+    "Wéi Wú"
+   ],
+   "n_authors": 3,
+   "date": "2026-12-23",
+   "updated": "2026-12-23",
+   "category": "cond-mat.quant-gas",
+   "cross_list": true,
+   "abstract": "Realizing superfluid in repulsive fermionic atoms is a long-standing goal of quantum simulation, but progress has been hindered by the low transition temperature Tc, as which typcially involves small pairing energy scales. Here we introduce a multi-component, symmetry-broken SUdagger(N) Fermi-Hubbard model in which a large pairing attraction V* can emerge between repulsive fermions. At large Hubbard U, this pairing scale exhibits roughly a linear dependence on Hubbard U, V* ∝-U , making it substantially stronger than that of established pairing mechanisms. Combined with a large number of fermionic components N, the enhanced pairing supports an elevated superfluid Tc in three-dimensional optical lattices. We outline a protocol for realizing an SUdagger(6) model with ¹⁷³Yb atoms via orbital Feshbach resonance, for which a critical temperature of order Tc∼0.1t - 0.2t is estimated by cluster dynamical mean-field theory calculations. We determine the dependence of Tc on key physical parameters and map out the corresponding superfluid phase diagrams. This work establishes a viable route toward realizing high-Tc superfluid of repulsive fermionic atoms in optical lattices.",
+   "url": "https://arxiv.org/abs/2612.40089",
+   "pdf": "https://arxiv.org/pdf/2612.40089",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.quant-gas",
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.39892",
+   "source": "arXiv",
+   "title": "The Andreev Singlet-Triplet Qubit",
+   "authors": [
+    "Markus Plautz",
+    "William Samuelson",
+    "Martin Leijnse",
+    "et al."
+   ],
+   "n_authors": 4,
+   "date": "2026-12-23",
+   "updated": "2026-12-23",
+   "category": "cond-mat.mes-hall",
+   "cross_list": true,
+   "abstract": "We propose the Andreev singlet-triplet (AST) qubit, in which two quantum dots are connected in series between superconducting leads to form a Josephson junction. As in Andreev spin qubits, the supercurrent through the junction depends on the qubit state. We show that, in the presence of spin-orbit coupling, crossed Andreev reflection via excited dot orbitals gives rise to a phase-dependent effective field that couples the singlet and triplet states. At a fixed phase difference, the AST qubit can be operated as a conventional singlet-triplet qubit, with initialization and readout by Pauli spin blockade and electrically controlled single-qubit gates. First-order protection against slow detuning and phase noise is maintained both at the idle point and during all gate operations. For two-qubit gates, we exploit the electrical tunability of the effective field to selectively couple any pair of qubits sharing a common Josephson junction, regardless of their separation and without changing the superconducting phase biases. The AST qubit thus combines the established operation of singlet-triplet qubits with the long-range connectivity of superconducting circuits.",
+   "url": "https://arxiv.org/abs/2612.39892",
+   "pdf": "https://arxiv.org/pdf/2612.39892",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Vortices and junctions"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.mes-hall",
+    "cond-mat.supr-con",
+    "quant-ph"
+   ]
+  },
   {
    "id": "2612.39714",
    "source": "arXiv",
@@ -353,7 +489,7 @@
    ],
    "n_authors": 13,
    "date": "2026-12-23",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "category": "quant-ph",
    "cross_list": true,
    "abstract": "Multiqubit operations on fixed-frequency transmons are often built from sequential CNOT gates driven by cross-resonance (CR), whose long durations accumulate decoherence errors. Although simultaneous drives can shorten them, driving two target qubits from one control qubit at their distinct frequencies has not been benchmarked as a calibrated gate. Here, we implement dual-target simultaneous CR (DT-SCR), which realizes a CNOTNOT gate natively in half the duration of two sequential CNOT gates at comparable CR amplitudes per target. We evaluate both gates by the same quantum process tomography procedure, obtaining average gate fidelities of 96.43% ± 0.41% for DT-SCR and 94.39% ± 0.52% for sequential CNOT. The equally low coherent errors of both gates indicate that the fidelity gain comes from the shorter duration, which roughly halves the decoherence error. Using error amplification, we measure an unconditional mixed-target XX rotation of about 2 mrad per DT-SCR gate, as predicted by the effective Hamiltonian we derive. For sequential CNOT, the rotation is too small to distinguish from zero. Finally, in a seven-qubit cluster-state preparation circuit, DT-SCR halves the entangling depth and raises the state fidelity from 72.6% ± 0.4% to 83.6% ± 0.4%.",
@@ -2182,144 +2318,6 @@
     "hep-th",
     "nucl-th"
    ]
-  },
-  {
-   "id": "2612.30325",
-   "source": "arXiv",
-   "title": "Effect of impurities on the superheating field of superconductors near the type-I–type-II boundary: Implications for impurity-diffused niobium",
-   "authors": [
-    "Takayuki Kubo"
-   ],
-   "n_authors": 1,
-   "date": "2026-12-18",
-   "updated": "2026-12-18",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "The effect of nonmagnetic impurities on the superheating field Brmsh of superconductors near the type-I–type-II boundary is investigated using nonlinear nonlocal Eilenberger theory. The superconducting material is characterized by the intrinsic parameter κ₀=λ₀/ξ₀ and the electronic mean free path ℓ, where λ₀ and ξ₀ are the clean-limit London penetration depth and the BCS coherence length, respectively. The stability of the Meissner state is examined against both one- and two-dimensional perturbations. For a Nb-like material with κ₀≃0.7, Brmsh decreases monotonically as ℓ is reduced from 15ξ₀ to ξ₀ at T/Tc=0.2, in contrast to the nonmonotonic behavior found previously for large-κ₀ superconductors. For ℓ=ξ₀, a mean free path close to the optimal range for high-Q₀ Nb cavities, Brmsh is approximately 1.26Bc(T), about 12% below the clean-limit value 1.44Bc(T), where Bc(T) is the thermodynamic critical field. This corresponds to an intrinsic accelerating-gradient limit of about 59,MV/m for a uniformly impurity-doped TESLA-shaped Nb cavity.",
-   "url": "https://arxiv.org/abs/2612.30325",
-   "pdf": "https://arxiv.org/pdf/2612.30325",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Moiré and 2D",
-    "Vortices and junctions"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "physics.acc-ph"
-   ]
-  },
-  {
-   "id": "2612.29972",
-   "source": "arXiv",
-   "title": "Superstructures and magnetic orders in heavily Cu-substituted (Fe₁₋ₓCuₓ)₁₊yTe",
-   "authors": [
-    "Saizheng Cao",
-    "Xin Ma",
-    "Dongsheng Yuan",
-    "et al."
-   ],
-   "n_authors": 20,
-   "date": "2026-12-18",
-   "updated": "2026-12-18",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Most iron-based superconductors exhibit stripe-type magnetism, characterized by the ordering vector bfQ=(frac12,frac12). In contrast, Fe₁₊yTe, the parent compound of the Fe₁₊yTe₁₋ₓSeₓ superconductors, exhibits double-stripe magnetic order associated with the ordering vector bfQ=(frac12,0). Here, we use elastic neutron scattering to investigate heavily Cu-substituted (Fe₁₋ₓCuₓ)₁₊yTe compounds and reveal that \\ys{(1) for x≳0.4, short-range magnetic order emerges around the stripe-type vector at bfQ=(frac12±δ,frac12±δ,frac12) with δ≈0.05; (2) the short-range magnetic order is associated with a superstructure modulation at bfQ=(frac13,frac13,frac12), with the magnetic correlation length shorter than that for the superstructure; and (3) for x≳0.55, we observe an additional inter-grown phase with higher Cu-content, characterized by a superstructure modulation vector bfQ=(frac13,frac13,0) and magnetic peaks at bfQ=(frac23,frac13,frac12)/(frac13,frac23,frac12). The positions of superstructure peaks suggest that relative to the tetragonal unit cell of Fe₁₊yTe, heavy Cu-substitution leads to Fe-Cu orderings that expand the unit cell by √2×3√2 times in the ab-plane, corroborated by first-principles calculations that suggest the formation of spin chains and spin ladders due to Fe-Cu ordering}. Our findings show that stripe-type magnetism is common in magnetically diluted iron pnictides and",
-   "url": "https://arxiv.org/abs/2612.29972",
-   "pdf": "https://arxiv.org/pdf/2612.29972",
-   "journal_ref": "Phys. Rev. B 109, 045142 (2024)",
-   "doi": "10.1103/PhysRevB.109.045142",
-   "topics": [
-    "Iron-based"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.str-el"
-   ]
-  },
-  {
-   "id": "2612.29588",
-   "source": "arXiv",
-   "title": "Influence of AlN Buffer Layer Texture on NbN and NbTiN Thin Films",
-   "authors": [
-    "Hudson T. Horne",
-    "D. Scott Holmes",
-    "Daniel F. Santavicca"
-   ],
-   "n_authors": 3,
-   "date": "2026-12-17",
-   "updated": "2026-12-17",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Aluminum nitride (AlN) buffer layers are used to enhance the superconducting properties of niobium nitride (NbN) and niobium titanium nitride (NbTiN) thin films, with this improvement often attributed to the close lattice match between the (002) plane of wurtzite AlN and the (111) plane of the face-centered cubic superconducting nitrides. In this work, AlN films were deposited on oxidized silicon substrates by reactive DC magnetron sputtering, and their dominant texture was changed between (100), (002), and (101) by varying the nitrogen-to-argon gas flow ratio and substrate temperature. NbN and NbTiN films with thicknesses of 10 nm and 120 nm were then deposited without substrate heating on AlN buffer layers with either dominant (002) or (101) texture, as well as directly on oxidized silicon. For 10 nm films, the AlN buffer layer increased the superconducting critical temperature by approximately 2.1 K for NbN and 1.4 K for NbTiN, while the effect was much smaller for 120 nm films. Similar improvements were observed for both AlN textures despite their substantially different lattice matching. These results suggest that, for low-temperature deposition, the benefit of an AlN buffer layer does not arise primarily from lattice matching. Instead, the results are consistent with the buffer layer acting as a barrier that suppresses interfacial reactions between the superconducting fil",
-   "url": "https://arxiv.org/abs/2612.29588",
-   "pdf": "https://arxiv.org/pdf/2612.29588",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Electron–phonon"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.mtrl-sci"
-   ]
-  },
-  {
-   "id": "2612.29516",
-   "source": "arXiv",
-   "title": "Higgs-Mediated Pinning of Electromagnetic Modes to the Pair-Breaking Edge",
-   "authors": [
-    "Karl Bergson Hallberg",
-    "Jacob Linder"
-   ],
-   "n_authors": 2,
-   "date": "2026-12-17",
-   "updated": "2026-12-17",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "A dc supercurrent lowers the onset of the quasiparticle continuum of a superconductor, ordinarily exposing nearby resonances to pair-breaking losses. In contrast, we predict that electromagnetic modes supported by superconducting screening can follow the descending continuum edge while remaining weakly damped. The mechanism arises because the same supercurrent that lowers the edge also activates the superconducting Higgs response, whose reactive contribution to the screening currents pulls the resonance towards the moving threshold. These two effects share a common depairing scale, yielding a nearly current-independent resonance equation governed by a single parameter measuring the mode's sensitivity to superconducting screening. We show that this occurs for photons, zero-field magnons, and magnon polaritons, providing a general mechanism for current-controlled collective excitations in superconducting structures.",
-   "url": "https://arxiv.org/abs/2612.29516",
-   "pdf": "https://arxiv.org/pdf/2612.29516",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con"
-   ]
-  },
-  {
-   "id": "2612.29250",
-   "source": "arXiv",
-   "title": "Optimizing Majorana parity qubits in hybrid quantum-dot-based Kitaev chains",
-   "authors": [
-    "Miguel Alvarado",
-    "D. Michel Pino",
-    "Maria José Calderón",
-    "et al."
-   ],
-   "n_authors": 5,
-   "date": "2026-12-17",
-   "updated": "2026-12-21",
-   "category": "cond-mat.mes-hall",
-   "cross_list": true,
-   "abstract": "Artificial Kitaev chains, built from quantum-dots coupled through superconductor-semiconductor hybrid segments, offer a bottom-up route to Majorana zero modes. Recent experiments have demonstrated sweet-spots, single-shot parity readout and coherent parity oscillations between two chains, realizing the first Majorana parity qubit. As qubit operations are not topologically protected, the coupler between the chains is critical for coherence. We develop a microscopic framework for hybrid quantum-dot arrays including 1/f charge noise, linking qubit dynamics and dephasing directly to experimental gate voltages. We uncover the distinct dephasing regimes and their underlying microscopic mechanisms, and show that replacing a normal quantum-dot coupler with a proximitized hybrid segment introduces noise sweet-spots and suppresses near-resonance dephasing. Together with holistic, noise-aware optimization of the Majorana sweet spots, this architecture enables fast (∼100 MHz) coherent operations with quality factors above 10² in extended chains.",
-   "url": "https://arxiv.org/abs/2612.29250",
-   "pdf": "https://arxiv.org/pdf/2612.29250",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Topological"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.mes-hall",
-    "cond-mat.supr-con",
-    "quant-ph"
-   ]
   }
  ],
  "journals": [
@@ -2664,22 +2662,6 @@
    "kind": ""
   },
   {
-   "id": "10.1038/d41586-026-04102-y",
-   "source": "Nature",
-   "journal": "Nature",
-   "title": "Superconductors achieve temperature milestone after decades",
-   "authors": [
-    "Davide Castelvecchi"
-   ],
-   "n_authors": 1,
-   "date": "2026-12-16",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/d41586-026-04102-y",
-   "doi": "10.1038/d41586-026-04102-y",
-   "topics": [],
-   "kind": ""
-  },
-  {
    "id": "10.1038/s41586-026-11367-w",
    "source": "Nature",
    "journal": "Nature",
@@ -2700,6 +2682,22 @@
     "Vortices and junctions"
    ],
    "kind": "experiment"
+  },
+  {
+   "id": "10.1038/d41586-026-04102-y",
+   "source": "Nature",
+   "journal": "Nature",
+   "title": "Superconductors achieve temperature milestone after decades",
+   "authors": [
+    "Davide Castelvecchi"
+   ],
+   "n_authors": 1,
+   "date": "2026-12-16",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/d41586-026-04102-y",
+   "doi": "10.1038/d41586-026-04102-y",
+   "topics": [],
+   "kind": ""
   },
   {
    "id": "10.1103/s93w-y8sc",
