@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-29T23:47:15+00:00",
+ "updated": "2026-12-30T06:50:29+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -64,6 +64,204 @@
   "arXiv AI"
  ],
  "arxiv": [
+  {
+   "id": "2612.47067",
+   "source": "arXiv",
+   "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+   "authors": [
+    "Akilan Ramasamy",
+    "Leonardo Matone",
+    "Jorge Vega Bazantes",
+    "et al."
+   ],
+   "n_authors": 8,
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We also develop 51 physics-informed magnetic, electronic, and structural (PIMES) features encoding carrier doping relative to the undoped parent, active-site geometry, magnetic impurities, local magnetism, and the density of states at the Fermi level. We estimate the latter from available Materials Project data for the parent without new first-principles calculations. With curated labels, composition plus PIMES gives the lowest error among the three XGBoost representations at every training size tested. Adding PIMES lowers mean test error by 1.4-8.5% across two tree ensembles and three graph neural networks, including pretrained models. These results demonstrate the importance of reliable expe",
+   "url": "https://arxiv.org/abs/2612.47067",
+   "pdf": "https://arxiv.org/pdf/2612.47067",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "AI and data"
+   ],
+   "kind": "computation",
+   "categories": [
+    "cond-mat.supr-con",
+    "cond-mat.mtrl-sci"
+   ]
+  },
+  {
+   "id": "2612.46822",
+   "source": "arXiv",
+   "title": "A pole–zero spectral principle and zeron pairing in correlated superconductors",
+   "authors": [
+    "Chandan Setty"
+   ],
+   "n_authors": 1,
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "category": "cond-mat.str-el",
+   "cross_list": true,
+   "abstract": "Poles of the Green's function typically determine properties of single-particle excitations. Recent work showed that in the strong-impurity limit of a correlated insulator, an interaction-driven zero of the Green's function can manifest as an in-gap excitation (a zeron), making the zero accessible to spectroscopy. Here we ask whether this connection generalizes beyond a single excitation. We establish a pole-zero spectral principle for constrained many-body systems. We show that poles of the propagator favored by the constraint coincide with zeros of the space excluded by it, and that the coupling between them maps each constrained eigenspace bijectively onto the corresponding zero space. We apply this principle to the pairing of two zerons. For a repulsive Hubbard plaquette, virtual hopping binds two zerons into a nearest-neighbor spin singlet. The resulting binding energy admits a dual description in terms of poles in the favored sector and zeros in the excluded sector. We discuss the significance of this local pairing mechanism to superconductivity in cuprates and nickelates.",
+   "url": "https://arxiv.org/abs/2612.46822",
+   "pdf": "https://arxiv.org/pdf/2612.46822",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Cuprates",
+    "Nickelates"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.mes-hall",
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.46676",
+   "source": "arXiv",
+   "title": "Interlayer vortex pairs drive the Berezinskii-Kosterlitz-Thouless transition in the XY bilayer model",
+   "authors": [
+    "A. Ponticelli",
+    "L. Salasnich",
+    "A. De Candia",
+    "et al."
+   ],
+   "n_authors": 6,
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "The nature of the Berezinskii-Kosterlitz-Thouless transition in the XY bilayer model has remained controversial, in particular regarding the role of topological excitations and the interpretation of different definitions of the helicity modulus. For nonzero ferromagnetic interlayer coupling, we identify the stiffness relevant to the transition through a common twist applied to both layers, consistent with the surviving symmetry under simultaneous phase rotations. Monte Carlo simulations support a transition driven by the unbinding of composite vortices and antivortices, each formed by same-sign vortices locked across the two layers. The stiffness is consistent with a universal jump that, when normalized per spin, is half the standard single-layer prediction at the same temperature. The critical temperatures extracted from stiffness and correlation-length scaling agree within numerical uncertainties throughout the investigated coupling range. Suppressing coincident same-sign interlayer vortices removes the observed transition signatures over the investigated temperature range, revealing the sensitivity of critical behavior to local constraints on vortex configurations. Together with the confinement of single-layer vortices, these results provide a microscopic test of the composite-vortex mechanism, with implications for coupled layered superfluids and superconductors.",
+   "url": "https://arxiv.org/abs/2612.46676",
+   "pdf": "https://arxiv.org/pdf/2612.46676",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Topological",
+    "Vortices and junctions"
+   ],
+   "kind": "computation",
+   "categories": [
+    "cond-mat.supr-con",
+    "cond-mat.stat-mech"
+   ]
+  },
+  {
+   "id": "2612.46485",
+   "source": "arXiv",
+   "title": "Resonance Fluorescence and Autler-Townes Spectra of a Bichromatically Driven Artificial Atom",
+   "authors": [
+    "V. V. Voskresenskii",
+    "A. Yu. Dmitriev",
+    "A. N. Bolgar",
+    "et al."
+   ],
+   "n_authors": 5,
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "category": "quant-ph",
+   "cross_list": true,
+   "abstract": "We experimentally study the resonance fluorescence (RF) of a superconducting artificial atom under bichromatic excitation. Two near-resonant tones dress the quantum states of a two-level emitter into Floquet states. The incoherent RF spectra reveal two main regimes: a series of resolved sidebands when the tone separation exceeds the natural linewidth, and a continuous band when it is smaller. An Autler-Townes probe also shows the dressed level spreading into a band. A two-level model, with a third level for the probe, describes both regimes.",
+   "url": "https://arxiv.org/abs/2612.46485",
+   "pdf": "https://arxiv.org/pdf/2612.46485",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [],
+   "kind": "theory",
+   "categories": [
+    "quant-ph",
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.46436",
+   "source": "arXiv",
+   "title": "Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators",
+   "authors": [
+    "Samane Kalhor",
+    "Mingqi Zhang",
+    "Kaveh Delfanazari"
+   ],
+   "n_authors": 3,
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "category": "eess.SY",
+   "cross_list": true,
+   "abstract": "The integration of superconducting electrodynamics with electrically tunable two-dimensional materials offers new opportunities for active terahertz (THz) nanophotonics. Here, we introduce a hybrid nanoplasmonic waveguide integrating graphene, hexagonal boron nitride and the layered high-temperature superconductor BSCCO, enabling electrical control of both amplitude and phase at deeply subwavelength scales. Through analytical modelling and numerical simulations, we reveal how superconducting electrodynamics and gate-tunable graphene conductivity jointly govern plasmonic mode coupling, electromagnetic confinement and dissipation. At 150 GHz, the hybrid architecture supports electromagnetic waveguiding through a 100 nm slot, corresponding to 1/20,000 of the free-space wavelength. Electrical gating enables an amplitude modulation efficiency of 0.065 dB/um and phase tunability of 1.49 rad/mm at 10 K. Compared with an equivalent gold-based architecture, the superconducting waveguide exhibits reduced propagation loss, approximately 10% enhanced phase tunability and an 18% improvement in the amplitude-modulation figure of merit. Comparative investigations of conventional and high-temperature superconductors reveal material-dependent design principles for electrically reconfigurable nanoplasmonics. By harnessing superconducting electrodynamics and gate-tunable graphene, this work opens",
+   "url": "https://arxiv.org/abs/2612.46436",
+   "pdf": "https://arxiv.org/pdf/2612.46436",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Moiré and 2D"
+   ],
+   "kind": "computation",
+   "categories": [
+    "eess.SY",
+    "cond-mat.mes-hall",
+    "cond-mat.supr-con",
+    "cs.AR",
+    "quant-ph"
+   ]
+  },
+  {
+   "id": "2612.46126",
+   "source": "arXiv",
+   "title": "100% Meissner diamagnetism in zero-field cooled highly compressed Pr₄Ni₃O₁₀",
+   "authors": [
+    "A. V. Korolev",
+    "E. F. Talantsev"
+   ],
+   "n_authors": 2,
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "The discovery of high-temperature superconductivity in pressurized bulk Ruddlesden-Popper nickelates Rn₊₁NinO₃n₊₁ (R=La or Pr and n=2,3,4 opened a new window to study the phenomenon of superconductivity in oxides. Several research groups have detected a diamagnetic moment in nickelate samples subjected to pressure, under zero-field-cooled (ZFC) conditions. The next question concerns the determination of the volume fraction f of the superconducting phase in these pressurized samples. To date, all groups have reported their values for f based on the postulate that f equals to the amplitude of the internal magnetic susceptibility χin measured in the ZFC mode, f=|χin|. For instance, Pei et al (2026 Sci. China-Phys. Mech. Astron. 69 237011) reported that f=|χin| ≳0.80 in the Pr₄Ni₃O₁₀ sample. To the best of our knowledge, we note that the postulate f=|χin| has neither been demonstrated through a rigorous and general theoretical derivation (covering all possible experimental scenarios) nor confirmed by direct experiments. Furthermore, we have calculated the magnetic moment of an ideal superconducting sample, mMeissner(Ha=795.77 A/m), with dimensions identical to those of the Pr₄Ni₃O₁₀ sample studied by Pei et al (2026), and we have found that this value, mMeissner(Ha=795.77 A/m), is equal to the experimental magnetic moment mZFC,sample(P=42.2 GPa, Ha=795.77 A/m, T=5 K) reported by Pe",
+   "url": "https://arxiv.org/abs/2612.46126",
+   "pdf": "https://arxiv.org/pdf/2612.46126",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Nickelates",
+    "Vortices and junctions"
+   ],
+   "kind": "experiment",
+   "categories": [
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.45867",
+   "source": "arXiv",
+   "title": "Minimal Quantum Geometry for Disordered Systems",
+   "authors": [
+    "Zachary Ducorsky",
+    "Jacob Shapiro"
+   ],
+   "n_authors": 2,
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "category": "math-ph",
+   "cross_list": true,
+   "abstract": "We study the motion of two electrons with an on-site attraction projected onto a pair of flat bands related by time reversal. Without assuming translation invariance we compute the Drude weight of the pair, i.e., the time-averaged response of its current to an electric impulse. As initial state we take the normalized projection of the sum of the on-site pairs in a box. Assuming locality, uniform pairing and the existence of certain thermodynamic limits, we prove that the Drude weight in any given direction is proportional to the infimum of the one-electron quantum metric in that direction over bounded changes of the position coordinate. In the periodic case it suffices to vary the positions of the orbitals in one unit cell and we recover, for a simple lowest pair eigenvalue at zero momentum, the formula of Huhtinen et al.\\ for the inverse effective mass. In general the infimum need not be attained. Even then, in two dimensions a nonzero Chern number of the spin-up band implies a strictly positive Drude weight in every direction. We exhibit a disordered flat Chern band for which the uncorrected quantum geometric tensor is unchanged whereas the trace of the Drude tensor strictly decreases.",
+   "url": "https://arxiv.org/abs/2612.45867",
+   "pdf": "https://arxiv.org/pdf/2612.45867",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [],
+   "kind": "",
+   "categories": [
+    "math-ph",
+    "cond-mat.dis-nn",
+    "cond-mat.supr-con"
+   ]
+  },
   {
    "id": "2612.45240",
    "source": "arXiv",
@@ -183,7 +381,7 @@
   {
    "id": "2612.44488",
    "source": "arXiv",
-   "title": "A parity-protected integer-fluxonium surface-code architecture with dynamically parked transmon couplers",
+   "title": "Parity-protected integer-fluxonium surface code with Z-biased leakage reduction and parked transmon couplers",
    "authors": [
     "Chih-Hsun Chien",
     "Chiang-Yuan Hu",
@@ -192,15 +390,16 @@
    ],
    "n_authors": 6,
    "date": "2026-12-28",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "category": "quant-ph",
    "cross_list": true,
-   "abstract": "Integer fluxonium at zero external flux encodes a qubit in its even-parity states |g⟩ and |f⟩, suppressing single-photon charge relaxation and leaving thermally saturated f→e decay as the main loss. We use the same parity selection rule to recover leakage passively. A 420 ns two-drive, resonator-assisted leakage reduction unit (LRU) runs during ancilla readout, leaves |g⟩,|f⟩ dark, and pumps 98.8% of |e⟩ back to |f⟩, turning each restored decay into a pure phase error. We place this LRU in a rotated fluxonium-transmon-fluxonium surface code with static zero-flux qubits and asymmetric-SQUID transmon couplers parked away from the qubits between gates and pulsed to their upper sweet spots for 95 ns CZ gates (8.3×10⁻⁴ simulated infidelity at 20 mK). Existing resonators reset excited couplers without coupler readout. With published fluxonium coherence and single-qubit errors, a 1% readout target, and assumed coupler coherence, explicit coupler-trajectory simulations with correlated matching give a logical error of 2.7×10⁻⁵ per 1796 ns cycle at d=7 and Λ₅/₇=5.0 for the XZZX code (22× below a matched transmon simulation), and Λ₇/₉=5.8 at d=9. Without the LRU, leakage accumulates over successive rounds. Temperature sweeps show that the 44-46 mK limit comes from warm resonators refilling parked couplers and driving reverse LRU pumping, not from the fluxonia. Building this processor ther",
+   "abstract": "Integer fluxonium at zero external flux encodes a qubit in its even-parity states |g⟩ and |f⟩, forbidding single-photon capacitive relaxation and leaving thermally saturated f→e decay into the odd-parity leakage state |e⟩ (13 MHz below |f⟩) as the dominant relaxation channel. We use the same parity selection rule to convert this leakage into Z-biased phase errors without extra check hardware. Applied during ancilla readout, a 420 ns two-drive, resonator-assisted leakage reduction unit (LRU) leaves |g⟩,|f⟩ dark and pumps 98.8% of |e⟩ back to |f⟩, turning each restored decay into a pure-Z error of probability pZ≈p/4 (leakage-channel Z/X bias ∼10³). We embed this LRU in a rotated surface code of static zero-flux fluxonia and asymmetric-SQUID transmon couplers that park below the plasmon band between gates and pulse to their upper sweet spots for 95 ns FAST DRAG CZ gates, with excited couplers reset parametrically through the existing resonators without coupler readout. Combining published fluxonium coherence and single-qubit errors with assumed coupler and readout parameters, coupler-trajectory simulations with correlated MWPM give an XZZX logical error of ε₇=2.7×10⁻⁵ per 1796 ns cycle (Λ₅/₇=5.0, 22× below a matched transmon simulation) and Λ₇/₉=5.8 at d=9 (ε₉=4.7×10⁻⁶, or 6.5×10⁻⁷ with ideal coupler reset). Without the LRU, leakage accumulates across rounds, whereas replacing |e⟩",
    "url": "https://arxiv.org/abs/2612.44488",
    "pdf": "https://arxiv.org/pdf/2612.44488",
    "journal_ref": "",
    "doi": "",
    "topics": [
+    "Triplet and ruthenates",
     "Vortices and junctions"
    ],
    "kind": "computation",
@@ -2113,206 +2312,6 @@
     "cond-mat.supr-con",
     "cond-mat.mtrl-sci"
    ]
-  },
-  {
-   "id": "2612.34016",
-   "source": "arXiv",
-   "title": "Robust superconducting and excitonic states at twofold higher-order Van Hove singularities in hexagonal lattices",
-   "authors": [
-    "Xinloong Han",
-    "Xianxin Wu"
-   ],
-   "n_authors": 2,
-   "date": "2026-12-21",
-   "updated": "2026-12-21",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "We investigate competing electronic instabilities in hexagonal systems hosting twofold higher-order van Hove singularities at two valleys using the parquet renormalization group approach. Owing to the power-law divergence of the density of states in two dimensions, particle-particle and particle-hole susceptibilities exhibit identical low-energy scaling, placing superconducting and particle-hole instabilities on equal footing. This unique feature gives rise to strong competition among unconventional intervalley superconductivity, intervalley-coherent order, and excitonic order. We further demonstrate that band-umklapp scattering plays a crucial role in selecting the leading instability by simultaneously enhancing intervalley pairing and reshaping the particle-hole channel. Depending on the strength and sign of the band-umklapp interaction, the system exhibits robust superconducting and excitons, controlled by the corresponding stable fixed trajectory. Our results establish twofold higher-order van Hove singularities as a promising platform for realizing and tuning exotic correlated orders driven by the interplay between Cooper and excitonic fluctuations.",
-   "url": "https://arxiv.org/abs/2612.34016",
-   "pdf": "https://arxiv.org/pdf/2612.34016",
-   "journal_ref": "Physical Review B 114, 334510 (2026)",
-   "doi": "",
-   "topics": [],
-   "kind": "",
-   "categories": [
-    "cond-mat.supr-con"
-   ]
-  },
-  {
-   "id": "2612.33721",
-   "source": "arXiv",
-   "title": "Superconductivity above 90 K in pressurized infinite-layer LaNiO2 single crystals",
-   "authors": [
-    "Yunong Wang",
-    "Lingfeng Xiao",
-    "Lingzhen Wang",
-    "et al."
-   ],
-   "n_authors": 10,
-   "date": "2026-12-20",
-   "updated": "2026-12-20",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Infinite-layer square-planar nickelates have become a family of unconventional high-temperature (high-Tc) superconductors(Ref.1-5) since the discovery of superconductivity at 15 K in thin films of Nd0.8Sr0.2NiO2(Ref.1) and near 40 K in hole doped SmNiO2 thin films(Ref.2). However, no superconductivity has been reported in bulk polycrystalline powders(Ref.6,7) or single crystals(Ref.8) of infinite-layer nickelates, imposing substantial constraints on the study of high-Tc superconductivity with diverse techniques. Here, we report superconductivity onset above 90 K (zero resistance at 28 K) in infinite-layer LaNiO2 single crystals under high pressure. LaNiO2 single crystals were synthesized through topotactic reduction of LaNiO3-δ single crystals, which were grown using flux method at ambient pressure. Energy dispersive spectroscopy (EDS) and Raman spectroscopy evidence high homogeneity in composition near the surface of the LaNiO2 crystals, and single crystal X-ray diffraction measurements revealed three major domains in a single crystal. Transport and magnetic measurements at ambient pressure revealed a metallic behavior above 50 K and an insulating spin-glass ground state. Superconductivity emerges at 20.8 GPa and the superconducting transition onset temperature increases up to 96 K at 56.9 GPa, comparable to the record of pressurized Ruddlesden-Popper nickelates(Ref.9). Notabl",
-   "url": "https://arxiv.org/abs/2612.33721",
-   "pdf": "https://arxiv.org/pdf/2612.33721",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Nickelates"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.mtrl-sci",
-    "cond-mat.str-el"
-   ]
-  },
-  {
-   "id": "2612.33485",
-   "source": "arXiv",
-   "title": "Complementary photonic heat switches beyond the Foster bound",
-   "authors": [
-    "F. Giazotto"
-   ],
-   "n_authors": 1,
-   "date": "2026-12-20",
-   "updated": "2026-12-20",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Photonic heat switches regulate the radiative energy exchanged between two electronic reservoirs through a superconducting circuit, and represent key building blocks for heat management in cryogenic quantum technologies. Yet, how tightly such a switch can be closed while preserving its ON-state transmission has not been established. Here, we theoretically investigate broadband, non-galvanic photonic heat switches. We show that, within a lumped, lossless and reciprocal description, an inductive series switch, such as a flux-biased SQUID chain below its plasma frequency, hosts a perfectly transmitted window imposed by Foster's reactance theorem, which limits its ON/OFF contrast to r≤1/d, d being the junction asymmetry of the SQUIDs; the bound is exact in the inductive approximation, for arbitrary coupling capacitance and temperature. A complementary series–shunt topology, standard in microwave engineering, suppresses this leakage by impedance mismatch and, when its OFF-state plateau covers the thermal band, yields r≃η/4d², η being the ON-state efficiency. For Al/AlOₓ tunnel junctions with sinusoidal current–phase relation, d=1,% and negligible parasitic loads, the predicted contrast exceeds 3×10³ with η=91–95,% between 50 and 100,mK, more than two orders of magnitude above the series-only switch. With InAs-on-insulator reservoirs, whose electron–phonon coupling and electronic hea",
-   "url": "https://arxiv.org/abs/2612.33485",
-   "pdf": "https://arxiv.org/pdf/2612.33485",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Topological",
-    "Electron–phonon",
-    "Vortices and junctions"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.mes-hall",
-    "quant-ph"
-   ]
-  },
-  {
-   "id": "2612.33390",
-   "source": "arXiv",
-   "title": "Self-Consistent Theory of Spin-Fluctuation-Mediated d-Wave Pairing and Pseudogap in the Quasi-Two-Dimensional Repulsive Hubbard Model",
-   "authors": [
-    "Dingli Yuan",
-    "Pengyi Chen",
-    "Kaichao Zhang",
-    "et al."
-   ],
-   "n_authors": 9,
-   "date": "2026-12-20",
-   "updated": "2026-12-20",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "We investigate the interplay between spin-fluctuation-mediated pairing and the pseudogap in the quasi-two-dimensional repulsive Hubbard model. A static particle-hole-induced interaction is combined with a pairing-fluctuation theory in which noncondensed pairs modify the fermionic spectrum and feed back on the effective interaction. A symmetry-adapted partial-wave expansion determines the momentum dependence of the gap self-consistently with its amplitude and the chemical potential. The pair-propagator spectra identify a leading B₁ instability. Near half filling, the transition temperature exhibits a dome-like dependence on the on-site repulsion, with the domes shifting toward weaker coupling as half filling is approached. The gap retains B₁ symmetry and diagonal nodes, with appreciable higher-harmonic contributions on the weak-coupling side near half filling. These results show how an electronically generated pairing interaction and its spectral feedback jointly determine the superconducting transition and gap structure.",
-   "url": "https://arxiv.org/abs/2612.33390",
-   "pdf": "https://arxiv.org/pdf/2612.33390",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Moiré and 2D"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.quant-gas"
-   ]
-  },
-  {
-   "id": "2612.33350",
-   "source": "arXiv",
-   "title": "Defect-Mediated Melting and Charge-4e Superconductivity of a Checkerboard Larkin-Ovchinnikov State",
-   "authors": [
-    "Pengyi Chen",
-    "Kaichao Zhang",
-    "Junru Wu",
-    "et al."
-   ],
-   "n_authors": 9,
-   "date": "2026-12-20",
-   "updated": "2026-12-20",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "We study the stability and thermal melting of checkerboard Larkin-Ovchinnikov (LO2) order in the spin-imbalanced attractive Hubbard model on a square lattice. We extrapolate the Bogoliubov-de Gennes free energies to an infinite momentum basis and construct their lower convex envelope at fixed spin densities. At U/t=4.5 and T/t=0.04, a broad LO2 region and two smaller LO2 pockets survive phase separation. A separate calculation of the projected G₀G susceptibility shows that both stripe and checkerboard states are stable against pair fluctuations that shift all ordering momenta together. In LO2, a half vortex binds a half dislocation along each modulation axis. The calculated stiffnesses favor joint melting via these composite defects in the central region. In both pockets, full dislocations have the lowest bare unbinding scale, allowing uniform charge-4e superconductivity to survive. At low density the pair dispersion is nearly degenerate along a ring. Its large radial curvature maintains the superfluid stiffness, while its small tangential curvature lowers the dislocation energy. Monte Carlo simulations of a phase model exhibit both routes and a third in which vortices proliferate first, leaving charge-density-wave order.",
-   "url": "https://arxiv.org/abs/2612.33350",
-   "pdf": "https://arxiv.org/pdf/2612.33350",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Vortices and junctions"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.str-el"
-   ]
-  },
-  {
-   "id": "2612.33329",
-   "source": "arXiv",
-   "title": "Effective theory of charge-6e condensation in kagome superconductors",
-   "authors": [
-    "Pengyi Chen",
-    "Kaichao Zhang",
-    "Junru Wu",
-    "et al."
-   ],
-   "n_authors": 9,
-   "date": "2026-12-20",
-   "updated": "2026-12-20",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Recent theoretical and experimental studies have suggested the emergence of charge-6e order in the kagome compounds AV₃Sb₅. In this work, starting from a nearest-neighbor pairing interaction, we show that the pair susceptibility favors a 2a₀ ×2a₀ pair-density-wave (PDW) state characterized by three wave vectors. Based on this, we derive the corresponding Ginzburg-Landau theory and demonstrate that, in the fluctuation regime, the effective model reduces to three coupled copies of the generalized XY model, with a weak frustrated interaction among the three components (\"colors\"). We investigate this model using Monte Carlo simulations and obtain its phase diagram. Both charge-2e and charge-6e ordered phases are identified, and strikingly, due to the frustrated coupling, the phase transition between the charge-6e and charge-2e phases is found to be first order. Our theory may explain the multi-charge flux quantization observed experimentally.",
-   "url": "https://arxiv.org/abs/2612.33329",
-   "pdf": "https://arxiv.org/pdf/2612.33329",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Kagome",
-    "Vortices and junctions"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.stat-mech"
-   ]
-  },
-  {
-   "id": "2612.33310",
-   "source": "arXiv",
-   "title": "Flat-Band-Assisted Nematic Superconductivity in the Repulsive Kagome Hubbard Model",
-   "authors": [
-    "Pengyi Chen",
-    "Kaichao Zhang",
-    "Junru Wu",
-    "et al."
-   ],
-   "n_authors": 8,
-   "date": "2026-12-20",
-   "updated": "2026-12-20",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "We study the repulsive kagome Hubbard model away from the upper van Hove singularity (vHs), where sublattice interference is less effective at suppressing scattering driven by the onsite repulsion U. Spin and charge fluctuations induce a nearest-neighbor attraction. The leading pairing instability is extended s wave below the upper vHs and d wave (E₂) above it. As the superconducting gap grows, interband pairing with the unoccupied flat band near Γ can outweigh the advantage of chiral d+id pairing at the Fermi surface. Mean-field theory then favors real dₓ₂₋y₂ pairing, which reduces sixfold symmetry to twofold, consistent with experiment. Using pair fluctuation theory, we compute the Berezinskii–Kosterlitz–Thouless transition temperature for extended s and real d waves and find substantial geometric and interband contributions to the superfluid density.",
-   "url": "https://arxiv.org/abs/2612.33310",
-   "pdf": "https://arxiv.org/pdf/2612.33310",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Kagome"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.str-el"
-   ]
   }
  ],
  "journals": [
@@ -2657,22 +2656,6 @@
    "kind": ""
   },
   {
-   "id": "10.1038/d41586-026-04102-y",
-   "source": "Nature",
-   "journal": "Nature",
-   "title": "Superconductors achieve temperature milestone after decades",
-   "authors": [
-    "Davide Castelvecchi"
-   ],
-   "n_authors": 1,
-   "date": "2026-12-16",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/d41586-026-04102-y",
-   "doi": "10.1038/d41586-026-04102-y",
-   "topics": [],
-   "kind": ""
-  },
-  {
    "id": "10.1038/s41586-026-11367-w",
    "source": "Nature",
    "journal": "Nature",
@@ -2693,6 +2676,22 @@
     "Vortices and junctions"
    ],
    "kind": "experiment"
+  },
+  {
+   "id": "10.1038/d41586-026-04102-y",
+   "source": "Nature",
+   "journal": "Nature",
+   "title": "Superconductors achieve temperature milestone after decades",
+   "authors": [
+    "Davide Castelvecchi"
+   ],
+   "n_authors": 1,
+   "date": "2026-12-16",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/d41586-026-04102-y",
+   "doi": "10.1038/d41586-026-04102-y",
+   "topics": [],
+   "kind": ""
   },
   {
    "id": "10.1103/s93w-y8sc",
@@ -3373,23 +3372,25 @@
    "kind": ""
   },
   {
-   "id": "10.1103/lrhl-j9bt",
+   "id": "10.1103/g262-dlhf",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
-   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
+   "title": "From Coherent to Fermionized Microwave Photons in a Superconducting Transmission Line",
    "authors": [
-    "Mitsuaki Kawamura",
-    "Takuya Nomoto",
-    "Niklas Witt",
+    "Alberto Tabarelli de Fatis",
+    "Stephanie Matern",
+    "Gianluca Rastelli",
     "et al."
    ],
    "n_authors": 4,
    "date": "2026-11-03",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/lrhl-j9bt",
-   "doi": "10.1103/lrhl-j9bt",
-   "topics": [],
-   "kind": "computation"
+   "abstract": "We investigate superconducting transmission lines as a novel platform for realizing a quantum fluid of microwave photons in a propagating geometry.",
+   "url": "https://doi.org/10.1103/g262-dlhf",
+   "doi": "10.1103/g262-dlhf",
+   "topics": [
+    "Vortices and junctions"
+   ],
+   "kind": ""
   },
   {
    "id": "10.1038/s41567-026-03504-z",
@@ -4276,25 +4277,6 @@
    "kind": ""
   },
   {
-   "id": "10.1038/s41567-026-03430-0",
-   "source": "Nat. Phys.",
-   "journal": "Nature Physics",
-   "title": "Publisher Correction: Reply to: Conductance measurements cannot distinguish crossed Andreev reflection from elastic co-tunnelling in normal–superconductor–normal junctions",
-   "authors": [
-    "Junya Feng",
-    "Henry F. Legg",
-    "Mahasweta Bagchi",
-    "et al."
-   ],
-   "n_authors": 6,
-   "date": "2026-08-03",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/s41567-026-03430-0",
-   "doi": "10.1038/s41567-026-03430-0",
-   "topics": [],
-   "kind": "experiment"
-  },
-  {
    "id": "10.1038/s41535-026-00930-3",
    "source": "npj Quantum Mater.",
    "journal": "npj Quantum Materials",
@@ -4476,6 +4458,36 @@
   }
  ],
  "ai": [
+  {
+   "id": "2612.47067",
+   "source": "arXiv",
+   "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+   "authors": [
+    "Akilan Ramasamy",
+    "Leonardo Matone",
+    "Jorge Vega Bazantes",
+    "et al."
+   ],
+   "n_authors": 8,
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We also develop 51 physics-informed magnetic, electronic, and structural (PIMES) features encoding carrier doping relative to the undoped parent, active-site geometry, magnetic impurities, local magnetism, and the density of states at the Fermi level. We estimate the latter from available Materials Project data for the parent without new first-principles calculations. With curated labels, composition plus PIMES gives the lowest error among the three XGBoost representations at every training size tested. Adding PIMES lowers mean test error by 1.4-8.5% across two tree ensembles and three graph neural networks, including pretrained models. These results demonstrate the importance of reliable expe",
+   "url": "https://arxiv.org/abs/2612.47067",
+   "pdf": "https://arxiv.org/pdf/2612.47067",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "AI and data"
+   ],
+   "kind": "computation",
+   "categories": [
+    "cond-mat.supr-con",
+    "cond-mat.mtrl-sci"
+   ],
+   "kind_of": "paper"
+  },
   {
    "id": "10.1103/3ks4-64cq",
    "source": "PRL",
@@ -4837,70 +4849,6 @@
    "kind": "theory",
    "categories": [
     "cond-mat.supr-con"
-   ],
-   "kind_of": "paper"
-  },
-  {
-   "id": "2609.19487",
-   "source": "arXiv",
-   "title": "ALIGNN 2.0: A Unified Line-Graph Neural Network Framework for Materials Screening, Force Fields, Inverse Design, Spectroscopy, and Microscopy",
-   "authors": [
-    "Jaehyung Lee",
-    "Charles Rhys Campbell",
-    "Akshaya Ajith",
-    "et al."
-   ],
-   "n_authors": 6,
-   "date": "2026-09-16",
-   "updated": "2026-09-16",
-   "category": "cond-mat.mtrl-sci",
-   "cross_list": true,
-   "abstract": "Graph neural networks are central to materials property prediction and machine-learning interatomic potentials, yet their reliance on specialized graph libraries hampers portability and reproducibility, and property and force-field models have historically required separate graph pipelines. We present ALIGNN 2.0, a dependency-free, pure-PyTorch reimplementation of the Atomistic Line Graph Neural Network, with the line graph and its batching built from scratch, running on current-generation accelerators and unifying scalar, spectral, tensorial, per-atom, and force-field prediction behind a single graph, a combination that to our knowledge no existing framework provides. Comparing radius and k-nearest-neighbor (kNN) graphs, the wider kNN graph is more accurate for properties while the smoothly varying radius graph is required for energy-conserving molecular dynamics. On the JARVIS-Leaderboard, ALIGNN 2.0 leads on 26 of 30 single-property benchmarks against the original ALIGNN, with large gains for piezoelectric and dielectric maxima, exfoliation energy, moduli, and superconducting Tc. The LAMMPS- and OpenMM-compatible ALIGNN-FF matches leading universal potentials on the Matbench-Discovery and CHIPS-FF benchmarks at a small fraction of their parameters while scaling to hundred-thousand-atom cells. We further use ALIGNN 2.0 as the denoiser in a conditional crystal-diffusion model,",
-   "url": "https://arxiv.org/abs/2609.19487",
-   "pdf": "https://arxiv.org/pdf/2609.19487",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "AI and data"
-   ],
-   "kind": "computation",
-   "categories": [
-    "cond-mat.mtrl-sci"
-   ],
-   "kind_of": "paper"
-  },
-  {
-   "id": "2609.17063",
-   "source": "arXiv",
-   "title": "Development of a Physics-Informed Neural Framework, MEOWN, for Rapid Prediction of Muon Stopping Sites in Crystalline Materials, for understanding Quantum Magnet employing Muon Spectroscopy",
-   "authors": [
-    "A. Pandey",
-    "K. Sharma",
-    "S. Ghosh",
-    "et al."
-   ],
-   "n_authors": 5,
-   "date": "2026-09-15",
-   "updated": "2026-12-09",
-   "category": "cond-mat.mtrl-sci",
-   "cross_list": true,
-   "abstract": "Muon-spin rotation and relaxation (muSR) is a sensitive local probe for investigating magnetic order, spin dynamics, superconductivity, and emergent electronic phases. Quantitative muSR analysis requires accurate knowledge of the implanted positive muon (mu+) stopping site, conventionally determined using computationally demanding density functional theory (DFT+mu) calculations. Here, we introduce MEOWN (Muon Engine for Optimized Weighted Networks), a Python-based, physics-informed framework for efficient muon-site prediction. MEOWN combines a Polarizable Unperturbed Electrostatic Potential (P-UEP) model, crystallographic space-group and Wyckoff symmetry analysis, a lightweight three-dimensional convolutional neural network (3D-CNN), trust-region Newton optimization, and multi-stage machine-learned interatomic potential and tight-binding relaxation methods, including MACE-MH-1, CHGNet, dxtb/GFN1-xTB, and xtbloom/GFN2-xTB, to account for host-lattice relaxation and muon-induced distortions. The framework incorporates electrostatic interactions, dielectric and Thomas-Fermi screening, ionic polarization, overlap repulsion, and zero-point energy. It also calculates electronic and nuclear dipolar magnetic fields directly from magnetic CIF (.mcif) data, enabling predictions of zero-field muSR precession frequencies. We benchmark MEOWN across eleven compounds spanning helimagnets, ion",
-   "url": "https://arxiv.org/abs/2609.17063",
-   "pdf": "https://arxiv.org/pdf/2609.17063",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Iron-based",
-    "Triplet and ruthenates",
-    "AI and data"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.mtrl-sci",
-    "cond-mat.str-el",
-    "math-ph",
-    "physics.data-an",
-    "quant-ph"
    ],
    "kind_of": "paper"
   }
