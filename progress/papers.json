@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-30T23:46:55+00:00",
+ "updated": "2026-12-31T06:50:31+00:00",
  "about": "New superconductivity papers from arXiv (cond-mat.supr-con, including cross-lists) and from Nature, Nature Physics, Nature Materials, Nature Communications, npj Quantum Materials, Science, Physical Review Letters and Physical Review X, and superconductivity news from Nature and science-news sites, refreshed every three hours. Topic and type tags are assigned automatically.",
  "sources": {
   "journals": [
@@ -64,6 +64,223 @@
   "arXiv AI"
  ],
  "arxiv": [
+  {
+   "id": "2612.48862",
+   "source": "arXiv",
+   "title": "Braiding of Majorana Zero Modes in a Three-Level Rabi Resonance System",
+   "authors": [
+    "Hongfa Pan",
+    "Zhenhua Qiao",
+    "Qian Niu"
+   ],
+   "n_authors": 3,
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "category": "quant-ph",
+   "cross_list": true,
+   "abstract": "We propose a Rabi-resonance-based protocol to braid two Majorana zero modes (MZMs) in a three-level system consisting of a degenerate MZM manifold and two excited states, which can be realized in a three-site Kitaev chain. Gate drives selectively couple the MZMs to the excited states, enabling their exchange through two independent pathways with sequential or parallel pulses. The required relative πphase shift between the pathways is controlled by the initial drive phases and inter-pulse delays. The same gates and drive tones enable MZM parity readout and proof-of-principle detection of the braiding phase.",
+   "url": "https://arxiv.org/abs/2612.48862",
+   "pdf": "https://arxiv.org/pdf/2612.48862",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Topological"
+   ],
+   "kind": "theory",
+   "categories": [
+    "quant-ph",
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.48360",
+   "source": "arXiv",
+   "title": "High-throughput discovery of ambient-pressure superconductors via rapid screening of electron-phonon coupling",
+   "authors": [
+    "Feng Zheng",
+    "Shiya Chen",
+    "Xiaoxi Zhang",
+    "et al."
+   ],
+   "n_authors": 8,
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "Accurate calculations of electron-phonon coupling (EPC) remain a major computational bottleneck in high-throughput searches for ambient-pressure superconductors. Here, we review recent advances in rapid EPC screening methods based on physical approximations and machine learning. Using full EPC calculations as benchmarks, we assess the accuracy of these methods in estimating coupling strengths and the reliability of the resulting candidate rankings. We then examine high-throughput searches for conventional superconductors among hydrides, borides, and borocarbides. These studies reveal that small structural distortions can substantially alter EPC and that metal substitution can stabilize the lattice while preserving strong coupling. We also discuss synthesis routes for X₂MH₆ hydrides and the challenge of retaining hydrogen upon decompression. We further examine the roles of phonons and spin fluctuations in systems where the pairing mechanism remains under debate. We conclude with an outlook on the high-throughput discovery of superconductors and propose strategies for identifying materials in which spin fluctuations can mediate pairing.",
+   "url": "https://arxiv.org/abs/2612.48360",
+   "pdf": "https://arxiv.org/pdf/2612.48360",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Hydrides",
+    "Electron–phonon",
+    "AI and data"
+   ],
+   "kind": "computation",
+   "categories": [
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.48277",
+   "source": "arXiv",
+   "title": "Layer-dependent electron-phonon coupling and superconductivity in MgB2-type ternary borides",
+   "authors": [
+    "Feng Zheng",
+    "Shiya Chen",
+    "Tianqi Wan",
+    "et al."
+   ],
+   "n_authors": 7,
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "We combine MatterSim-based convex-hull prescreening with a zone-center electron-phonon coupling (EPC) descriptor,λΓ,to screen MgB₂-type ternary borides for superconductivity at ambient pressure. Of the 5,928 structures screened, 25 meet the screening criteria and are dynamically stable. MatterSim captures the overall trend in thermodynamic stability, while density-functional theory refines the stability ranking. Full Brillouin-zone EPC calculations predict that ten compounds, including nine X₂YB₆ borides and KAlB₄, have Allen-Dynes superconducting transition temperatures (Tc) above the value of 22.3 K calculated for MgB₂ using the same protocol. In the nine X₂YB₆ compounds, the neighboring metal layers affect the distribution of B σ states at the Fermi level. In each compound, in-plane vibrations of the B layer with the higher σ density of states contribute more to the EPC. In Ni₂TiB₆,strong coupling to both in-plane B vibrations and Ni modes yields the highest predicted Tc among the candidates (43.8 K). These results highlight the interplay between layer-dependent electronic structure and metal vibrations in enhancing superconductivity and provide an efficient framework for exploring MgB₂-type superconductors and related materials.",
+   "url": "https://arxiv.org/abs/2612.48277",
+   "pdf": "https://arxiv.org/pdf/2612.48277",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Electron–phonon"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.supr-con"
+   ]
+  },
+  {
+   "id": "2612.48225",
+   "source": "arXiv",
+   "title": "Emergence of a superconducting Tc plateau in imbalanced trilayer Hubbard model",
+   "authors": [
+    "Xingfu Cai",
+    "Xun Liu",
+    "Mi Jiang"
+   ],
+   "n_authors": 3,
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "In the Bi₂Sr₂Ca₂Cu₃O₁₀₊δ cuprate, the superconducting (SC) transition temperature Tc forms a plateau extending from optimal doping to the overdoped regime, rather than a generic dome in cuprates. Motivated by this anomaly, we study the imbalanced trilayer Hubbard model at a series of average hole-doping levels using dynamical cluster quantum Monte Carlo calculations, focusing on how Tc depends on the hole distribution between the underdoped inner layer (IL) and the overdoped outer layers (OL). We find a Tc plateau in a wide average hole doping regime δavg = 0.1 to 0.175 and the interplay between the IL and the OL enhances the SC instability dominantly hosted in the IL. Our results not only identify that the hole distribution between the IL and the OL could be a key ingredient for the Tc plateau, but also provide a possible route to realize higher Tc in other multilayer cuprate superconductors via delicate tuning of hole distribution among layers.",
+   "url": "https://arxiv.org/abs/2612.48225",
+   "pdf": "https://arxiv.org/pdf/2612.48225",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Cuprates"
+   ],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.supr-con",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.48203",
+   "source": "arXiv",
+   "title": "Absence of superconductivity in the half-filled t-J-U model",
+   "authors": [
+    "Benedikt Fauseweh"
+   ],
+   "n_authors": 1,
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "category": "cond-mat.str-el",
+   "cross_list": true,
+   "abstract": "We prove that the ground states of the t-J-U model, the Hubbard model with on-site repulsion U>0 and an additional antiferromagnetic exchange J≥0 between neighboring sites, at half filling do not exhibit superconducting off-diagonal long-range order. For every connected bipartite graph with maximum degree at most Δ and for JΔ≤4U, the largest eigenvalue of the two-particle reduced density matrix is o(V) in the number of sites V. On the square lattice this excludes the d-wave gossamer superconductivity that various theoretical calculations have predicted for the half-filled model, including its coexistence with antiferromagnetism. The proof extends our recent result for the Hubbard model, and we focus on the required changes in the proof technique. The results of this paper have been formally verified in the Lean theorem prover.",
+   "url": "https://arxiv.org/abs/2612.48203",
+   "pdf": "https://arxiv.org/pdf/2612.48203",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.str-el",
+    "cond-mat.supr-con",
+    "math-ph"
+   ]
+  },
+  {
+   "id": "2612.47962",
+   "source": "arXiv",
+   "title": "Remote-band geometry and dispersion in the Ginzburg–Landau coherence length of flat-band superconductors",
+   "authors": [
+    "Yasuhiro Tada"
+   ],
+   "n_authors": 1,
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "We study how remote bands modify the Ginzburg–Landau (GL) coherence length of an isolated flat-band superconductor within the ladder approximation. For a spectrally flattened N-orbital model, we derive a simple closed relation showing that the full multiband GL coherence length is shorter than its band-projected value despite identical quantum geometry. We then allow distinct dispersive remote bands and obtain the general weak-coupling correction under symmetry conditions. The correction separates into a positive target–remote quantum-metric term and negative contributions from remote-band velocities and relative remote-band geometry, so its sign need not be universal. Calculations for the honeycomb-lattice Li–Wu and square-lattice Kapit–Mueller models illustrate both shortening and lengthening of the GL coherence length. These results clarify the limits of geometric estimates of the coherence length derived from band projection in multiband Gaussian GL theory.",
+   "url": "https://arxiv.org/abs/2612.47962",
+   "pdf": "https://arxiv.org/pdf/2612.47962",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.supr-con",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.47865",
+   "source": "arXiv",
+   "title": "Rational design of a candidate cobalt-pnictide superconductor",
+   "authors": [
+    "Yufei Huang",
+    "Zhiping Yin"
+   ],
+   "n_authors": 2,
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "The continued discoveries of unconventional high-temperature superconductivity in cuprates, iron pnictides, and nickelates raise the possibility that this phenomenon is widespread, if not ubiquitous, across transition-metal (TM) materials. This inspires us to rationally design a candidate unconventional superconductor among transition-metal compounds. Here we focus on the cobalt pnictide BaCoAsO, an analogue of the well-studied LaFeAsO system. We perform a global structure search using a particle-swarm algorithm and identify the lowest-enthalpy crystal structure, which features the same TM-As layers characteristic of iron pnictides. The electronic structure is investigated using DFT+DMFT. While the dominant orbital switches to Co 3d_(x^2-y^2 ), the material exhibits Fermi-surface pockets centered at the Brillouin zone center and corners. Spin dynamics are further investigated using DFT+DMFT including the two-particle vertex correction. In the parent compound, we find coexisting ferromagnetic (FM) and antiferromagnetic (AFM) spin fluctuations, whose relative strengths are highly sensitive to the structural parameters, especially the As height. In particular, the low-energy spin excitations are concentrated at the commensurate wave vector (H, K) = (1, 0), a hallmark of most iron-based superconductors. Upon hole doping, the low-energy FM excitations are strongly suppressed and bec",
+   "url": "https://arxiv.org/abs/2612.47865",
+   "pdf": "https://arxiv.org/pdf/2612.47865",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Cuprates",
+    "Nickelates",
+    "Iron-based"
+   ],
+   "kind": "computation",
+   "categories": [
+    "cond-mat.supr-con",
+    "cond-mat.str-el"
+   ]
+  },
+  {
+   "id": "2612.47589",
+   "source": "arXiv",
+   "title": "Atomic-to-collective evolution of subgap excitations in three-dimensional Coulomb-paired fermion condensates",
+   "authors": [
+    "G. F. Mkrtchian"
+   ],
+   "n_authors": 1,
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "category": "cond-mat.quant-gas",
+   "cross_list": true,
+   "abstract": "As their density increases, charge-neutral two-component Coulomb systems (electron-hole matter, electron-positron matter) evolve from a dilute gas of hydrogenic pairs to a dense fluid of overlapping pairs. We study the collective excitations of this paired state at zero temperature in 3D using bare Coulomb Hartree-Fock-Bogoliubov theory and its conserving linearization. For equal masses the model is universal in the effective Bohr radius aX and binding energy EX, so the results apply to excitonic systems with a static dielectric constant and for the spin-singlet paired branch to positronium. We follow three main subgap branches. In addition to the neutral Goldstone mode, the 1s→2p transition develops into a charge-active branch whose spectral fractions approach the hydrogenic values at low density. The 2s transition develops into a Higgs-like amplitude mode which at naX³=0.36 is 0.38EX below the pair-breaking threshold, carries most of the inverse moment amplitude spectral weight at zero momentum and modulates the gap at nearly constant shape. At zero momentum, the s-wave response reduces exactly to a radial problem that shows a Rydberg-like series of bound pair-breaking states at the threshold and no further resonance in the second-sheet region we searched. The dilute composite-boson description acquires substantial errors near naX³∼10⁻², and within mean-field theory the unifo",
+   "url": "https://arxiv.org/abs/2612.47589",
+   "pdf": "https://arxiv.org/pdf/2612.47589",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [],
+   "kind": "theory",
+   "categories": [
+    "cond-mat.quant-gas",
+    "cond-mat.supr-con",
+    "physics.atom-ph"
+   ]
+  },
   {
    "id": "2612.47067",
    "source": "arXiv",
@@ -2084,234 +2301,6 @@
     "cond-mat.supr-con",
     "math-ph"
    ]
-  },
-  {
-   "id": "2612.34852",
-   "source": "arXiv",
-   "title": "Curvature of the superconducting density matrix functional from the Eliashberg self-energy",
-   "authors": [
-    "Ryosuke Akashi"
-   ],
-   "n_authors": 1,
-   "date": "2026-12-21",
-   "updated": "2026-12-21",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Relating the one-particle Green's function to density matrix functionals has been a recurring theme in many-body theory. In thermal equilibrium, the time-dependent Green's function may be seen as a redundant intermediate variable for the density matrix functional, and it should be possible to embed its effect in a formally static formula by appropriate elimination of the temporal dimension. We demonstrate such a formulation for the total free-energy curvature with respect to the anomalous part of the superconducting density matrix around the normal state. The elimination takes the form of a Schur complement, whose second term expresses how the internal temporal profile of pair amplitude relaxes at fixed equal-time pair density; this term carries the retardation effect. The resulting formula is independent of the choice of the Kohn-Sham reference system, requires no self-consistency beyond the normal state, and is evaluated with only the interacting normal-state Green's function and the four-point pairing vertex. The temperature at which its lowest eigenvalue vanishes is the superconducting transition temperature and the corresponding eigenvector gives the critical mode of the pair fluctuation. Using the formula, we assess the model exchange-correlation kernels in the superconducting density functional theory which were constructed with reference to the Migdal-Eliashberg theory ",
-   "url": "https://arxiv.org/abs/2612.34852",
-   "pdf": "https://arxiv.org/pdf/2612.34852",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Electron–phonon"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.str-el",
-    "physics.comp-ph"
-   ]
-  },
-  {
-   "id": "2612.34837",
-   "source": "arXiv",
-   "title": "Squeezed-light-induced superconductivity",
-   "authors": [
-    "Shohei Imai",
-    "Kazuaki Takasan"
-   ],
-   "n_authors": 2,
-   "date": "2026-12-21",
-   "updated": "2026-12-21",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "A central challenge in light-induced superconductivity is to promote Cooper pairing on ultrafast timescales with limited fluence. We show theoretically that field fluctuations and quantum coherence in bright squeezed vacuum (SV) can each enhance pairing in a normal metal. SV's broad amplitude distribution allows strong fields even at low mean intensity. In a two-dimensional model for d-wave superconductors, time-dependent mean-field calculations show that the pair amplitude can grow nearly exponentially under continuous-wave SV illumination but decay under conventional laser light of the same mean intensity. High-frequency Floquet theory predicts that this growth eventually occurs at any nonzero mean SV intensity. SV pulses require a lower mean fluence than laser pulses for the same amplification, and calculations with fast electronic relaxation suggest enhanced superconducting phase stiffness. To exploit SV's quantum coherence, we propose measuring the outgoing light and selecting an outcome that allows electronic states produced by different field amplitudes to interfere. Exact diagonalization on a finite lattice shows that SV can accelerate the growth of pair correlations beyond what is achievable with any classical light source at the same mean photon number and success probability. Our results open the way to ultrafast control of many-body order with quantum light.",
-   "url": "https://arxiv.org/abs/2612.34837",
-   "pdf": "https://arxiv.org/pdf/2612.34837",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Moiré and 2D"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "quant-ph"
-   ]
-  },
-  {
-   "id": "2612.34820",
-   "source": "arXiv",
-   "title": "Localized Majorana spintronics in the topological superconductor Fe(Te,Se)",
-   "authors": [
-    "Hanbin Deng",
-    "Wei Song",
-    "Fazhi Yang",
-    "et al."
-   ],
-   "n_authors": 24,
-   "date": "2026-12-21",
-   "updated": "2026-12-21",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "In topological superconductors, Majorana zero modes are predicted to exhibit spin polarization-a hallmark property that distinguishes them from non-topological states. However, experimental confirmation in quantum materials remains challenging. Here, we report the detection of hysteretic spin polarization of the Majorana zero mode in a bulk topological superconductor. We study the zero mode realized in a quantum anomalous vortex induced by an interstitial Fe impurity in the iron-based superconductor FeTe0.55Se0.45 with superconducting topological surface states. In our scanning tunnelling microscopy measurements, we observe pronounced spin polarization of the zero mode and resolve its distinct response to magnetic-field sweeps at atomic scale. The mode exhibits hysteresis, characterized by bistable spin polarization and a finite coercive field, and forms a butterfly-shaped hysteresis loop when probed with a ferromagnetic tip. This hysteresis is further confirmed using an antiferromagnetic tip, which reveals a single hysteresis loop exhibiting exchange bias. The loop polarity and exchange bias can be simultaneously switched by tuning the tip magnetization. Our findings provide evidence for Majorana zero modes and demonstrate their controllable memory bistability for atomic-scale spintronics in topological superconductors.",
-   "url": "https://arxiv.org/abs/2612.34820",
-   "pdf": "https://arxiv.org/pdf/2612.34820",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Iron-based",
-    "Topological",
-    "Vortices and junctions"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.str-el"
-   ]
-  },
-  {
-   "id": "2612.34788",
-   "source": "arXiv",
-   "title": "Thermoelectric limits to the detection of nonreciprocal charge transport in YBa₂Cu₃O₇₋δ Tesla valves",
-   "authors": [
-    "Núria Alcalde-Herraiz",
-    "Karn Rongrueangkul",
-    "Viktor Frilén",
-    "et al."
-   ],
-   "n_authors": 8,
-   "date": "2026-12-21",
-   "updated": "2026-12-21",
-   "category": "cond-mat.str-el",
-   "cross_list": true,
-   "abstract": "We present nonlinear transport measurements on nanoscale Tesla valves (TVs) patterned from 50 nm- and 10 nm-thick YBa₂Cu₃O₇₋δ (YBCO) films, with widths from 220 nm down to 75 nm, in the normal state at T ≈100 K and at current densities up to ≈10 MA cm⁻². We determine the resolution with which a nonreciprocal voltage can be measured in such nanostructures, and the mechanisms that limit it. After correcting for the drift of the bath temperature, this resolution is 0.04-0.3 mV, corresponding to a relative resolution of 10⁻⁴ of the applied voltage. In 10 nm-thick TVs we observe a voltage asymmetry of up to 0.5 mV. Finite-element electrothermal simulations indicate that a voltage of this magnitude is generated by thermoelectric effects, due to nonuniform Joule heating in combination with spatial variations of the Seebeck coefficient, and the asymmetry is strongly reduced when the current injection points are widened. Although TVs are designed to exhibit a polarity-dependent resistance for hydrodynamic electron flow, our measurements are accounted for without invoking such a flow. We estimate that inertial effects would generate voltages of order 1 μV or less in our devices. These results establish thermoelectricity as a major source of second-order signals in cuprate nanostructures and provide a framework for interpreting nonreciprocal transport experiments in quantum materials.",
-   "url": "https://arxiv.org/abs/2612.34788",
-   "pdf": "https://arxiv.org/pdf/2612.34788",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Cuprates"
-   ],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.str-el",
-    "cond-mat.supr-con"
-   ]
-  },
-  {
-   "id": "2612.34780",
-   "source": "arXiv",
-   "title": "Thermomagnetic Flux Avalanches Triggered by External Perturbations in Metastable Critical States of Nb Films",
-   "authors": [
-    "Danusa do Carmo",
-    "Antonio Marcos Helgueira de Andrade",
-    "Ana Augusta Mendonça de Oliveira",
-    "et al."
-   ],
-   "n_authors": 5,
-   "date": "2026-12-21",
-   "updated": "2026-12-21",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Thermomagnetic flux avalanches threaten the stability of superconducting thin films, producing magnetic noise, voltage transients, and local heating. We investigate metastable critical states in 200-nm-thick Nb films subjected to perpendicular magnetic-field sweeps, transport-current pulses, and temperature ramps at constant applied field. Magneto-optical imaging and dc magnetometry correlate spatial flux redistribution with the macroscopic magnetic response. During field sweeps, dendritic avalanches occur within a thermomagnetic instability region bounded by lower and upper threshold fields, whereas flux penetration is smooth outside this region. In unstable states, current pulses trigger dendritic avalanches preferentially at the edge where transport and shielding currents flow in the same direction. In stable states, these pulses induce smooth, spatially asymmetric flux redistribution. The lower threshold field decreases approximately linearly with pulse amplitude, while its zero-current value increases as sample width decreases. Temperature ramps at constant applied field also trigger dendritic avalanches below the threshold temperature, followed by smooth flux redistribution in the stable regime. These results demonstrate that the response to magnetic, electrical, and thermal perturbations is governed by the stability of the prepared critical state, with sample geometry as",
-   "url": "https://arxiv.org/abs/2612.34780",
-   "pdf": "https://arxiv.org/pdf/2612.34780",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [],
-   "kind": "experiment",
-   "categories": [
-    "cond-mat.supr-con"
-   ]
-  },
-  {
-   "id": "2612.34676",
-   "source": "arXiv",
-   "title": "Packing-Guided Design of Hypervalent Hydrides for High-Temperature Superconductivity at Reduced Pressures",
-   "authors": [
-    "Hao Ma",
-    "Tian Cui",
-    "Qiwen Jiang",
-    "et al."
-   ],
-   "n_authors": 8,
-   "date": "2026-12-21",
-   "updated": "2026-12-21",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Metallic hydrogen is predicted to exhibit high-temperature superconductivity, but its realization requires extreme pressures. Chemical precompression lowers the stabilization pressure of hydrides, yet a geometric criterion for identifying promising low-pressure superconducting motifs remains elusive. Here we establish a packing-guided design principle that combines efficient host-lattice packing with hypervalent hydrogen-rich building blocks. Using the atomic packing fraction as a geometric screening criterion, we identify the CsCl-type AXH₁₂ motif as a favorable prototype for constructing compact hydrogen-rich frameworks. First-principles searches across ternary systems reveal a family of cubic AXH₁₂ hydrides that become thermodynamically stable down to approximately 30 GPa. Molecular-orbital analysis of ThReH₁₂ demonstrates that H-derived nonbonding orbitals act as an electron reservoir for hypervalent configurations beyond the 18-electron rule, ensuring both intraunit Re-H rigidity and H-dominant metallicity at the Fermi level. With anharmonic effects included, ThReH₁₂ remains dynamically stable down to 10 GPa with a predicted Tc of 127-135 K and a figure of merit S ≈3.4, while ThWH₁₂ retains dynamical stability even at ambient pressure with a Tc of 95-102 K. Anharmonicity also stabilizes LaReH₁₂ at 55 GPa, yielding a Tc of 112-121 K. These findings link dense packing with h",
-   "url": "https://arxiv.org/abs/2612.34676",
-   "pdf": "https://arxiv.org/pdf/2612.34676",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Hydrides"
-   ],
-   "kind": "computation",
-   "categories": [
-    "cond-mat.supr-con"
-   ]
-  },
-  {
-   "id": "2612.34474",
-   "source": "arXiv",
-   "title": "Charge Density Wave Order Enhances Ising Superconductivity in Bilayer NbSe₂",
-   "authors": [
-    "Alessandro Orsini",
-    "Adolfo O. Fumega"
-   ],
-   "n_authors": 2,
-   "date": "2026-12-21",
-   "updated": "2026-12-21",
-   "category": "cond-mat.mtrl-sci",
-   "cross_list": true,
-   "abstract": "In Ising superconductors, spin–orbit coupling and broken inversion symmetry lock the spins of the Cooper pairs out of plane, allowing two-dimensional superconductivity to survive in-plane magnetic fields far above the Pauli limit. NbSe₂, a paradigmatic van der Waals Ising superconductor, also hosts a charge density wave (CDW) down to the monolayer. However, how the CDW affects the Ising protection has remained unexplored. Here, using ab initio derived low-energy models, we show that the CDW, which weakens the Ising protection in the monolayer by gapping spin-polarized states, enhances it in the bilayer by breaking inversion symmetry. The undistorted 2H bilayer is centrosymmetric and nearly Pauli limited. Different CDWs in the two layers restore spin-split bands, promoting an Ising protection that sustains superconductivity up to the highest measured fields. Beyond the usual competition between the two phases, our results establish charge order as a route to engineer Ising superconductivity.",
-   "url": "https://arxiv.org/abs/2612.34474",
-   "pdf": "https://arxiv.org/pdf/2612.34474",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Moiré and 2D"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.mtrl-sci",
-    "cond-mat.mes-hall",
-    "cond-mat.str-el",
-    "cond-mat.supr-con"
-   ]
-  },
-  {
-   "id": "2612.34325",
-   "source": "arXiv",
-   "title": "Topology evolution of electronic band, Fermi surfaces, and superconductivity in RTG via dual control of displacement-field and carrier-density",
-   "authors": [
-    "Yongheng Ge",
-    "Xiaoxu Wang",
-    "Jinyu Zou",
-    "et al."
-   ],
-   "n_authors": 4,
-   "date": "2026-12-21",
-   "updated": "2026-12-21",
-   "category": "cond-mat.supr-con",
-   "cross_list": false,
-   "abstract": "Rhombohedral tetralayer graphene (RTG) offers a highly tunable platform in which band topology, Fermi-surface reconstruction, and unconventional superconductivity are controlled by displacement field and carrier density. Using a tight-binding model that incorporates trigonal warping, layer-antiferromagnetic order, and intrinsic spin-orbit coupling, we show that the K and K' valleys undergo asynchronous band inversions under an increasing displacement field, leading to three quantum anomalous Hall phases with Chern numbers C=3, 4 and 1 successively. The Fermiology evolution in the displacement-field and carrier-density spaces is determined. All three superconducting phases (SC₁-SC_3) are identified near the Lifshitz boundaries, and display distinct Fermi surfaces: single-pocket (SC_1), annular (SC_2) and three-pocket (SC_3), respectively. Energy calculations find that these supconducting phases favor chiral p-wave pairing, leading to the distinct topological superconducting (TSC) BdG Chern numbers C_{\\mathrm{BdG}}=1, 0 and 3$, respectively. A further analysis of the BdG pseudospin winding on the Fermi surfaces can interpret the TSC mechanism well. Our results provide a unified description of band evolution, Fermi-surface reconstruction, and TSC states in RTG, laying a foundation for further regulation of such system.",
-   "url": "https://arxiv.org/abs/2612.34325",
-   "pdf": "https://arxiv.org/pdf/2612.34325",
-   "journal_ref": "",
-   "doi": "",
-   "topics": [
-    "Moiré and 2D",
-    "Topological",
-    "Electron–phonon"
-   ],
-   "kind": "theory",
-   "categories": [
-    "cond-mat.supr-con",
-    "cond-mat.mtrl-sci"
-   ]
   }
  ],
  "journals": [
@@ -2781,22 +2770,6 @@
    "kind": ""
   },
   {
-   "id": "10.1038/d41586-026-04102-y",
-   "source": "Nature",
-   "journal": "Nature",
-   "title": "Superconductors achieve temperature milestone after decades",
-   "authors": [
-    "Davide Castelvecchi"
-   ],
-   "n_authors": 1,
-   "date": "2026-12-16",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/d41586-026-04102-y",
-   "doi": "10.1038/d41586-026-04102-y",
-   "topics": [],
-   "kind": ""
-  },
-  {
    "id": "10.1038/s41586-026-11367-w",
    "source": "Nature",
    "journal": "Nature",
@@ -2817,6 +2790,22 @@
     "Vortices and junctions"
    ],
    "kind": "experiment"
+  },
+  {
+   "id": "10.1038/d41586-026-04102-y",
+   "source": "Nature",
+   "journal": "Nature",
+   "title": "Superconductors achieve temperature milestone after decades",
+   "authors": [
+    "Davide Castelvecchi"
+   ],
+   "n_authors": 1,
+   "date": "2026-12-16",
+   "abstract": "",
+   "url": "https://doi.org/10.1038/d41586-026-04102-y",
+   "doi": "10.1038/d41586-026-04102-y",
+   "topics": [],
+   "kind": ""
   },
   {
    "id": "10.1103/s93w-y8sc",
@@ -3393,23 +3382,25 @@
    "kind": ""
   },
   {
-   "id": "10.1103/lrhl-j9bt",
+   "id": "10.1103/g262-dlhf",
    "source": "PRL",
    "journal": "Phys. Rev. Lett.",
-   "title": "First-Principles Calculation of Coherence Length and Penetration Depth Based on Density Functional Theory for Superconductors",
+   "title": "From Coherent to Fermionized Microwave Photons in a Superconducting Transmission Line",
    "authors": [
-    "Mitsuaki Kawamura",
-    "Takuya Nomoto",
-    "Niklas Witt",
+    "Alberto Tabarelli de Fatis",
+    "Stephanie Matern",
+    "Gianluca Rastelli",
     "et al."
    ],
    "n_authors": 4,
    "date": "2026-11-03",
-   "abstract": "",
-   "url": "https://doi.org/10.1103/lrhl-j9bt",
-   "doi": "10.1103/lrhl-j9bt",
-   "topics": [],
-   "kind": "computation"
+   "abstract": "We investigate superconducting transmission lines as a novel platform for realizing a quantum fluid of microwave photons in a propagating geometry.",
+   "url": "https://doi.org/10.1103/g262-dlhf",
+   "doi": "10.1103/g262-dlhf",
+   "topics": [
+    "Vortices and junctions"
+   ],
+   "kind": ""
   },
   {
    "id": "10.1038/s41567-026-03504-z",
@@ -4273,28 +4264,6 @@
    "doi": "10.1038/s41586-026-10865-1",
    "topics": [],
    "kind": ""
-  },
-  {
-   "id": "10.1038/s41535-026-00930-3",
-   "source": "npj Quantum Mater.",
-   "journal": "npj Quantum Materials",
-   "title": "Robust field-free superconducting diode effect in FeTe0.55Se0.45",
-   "authors": [
-    "Peng Dong",
-    "Jinghui Wang",
-    "Yanjiang Wang",
-    "et al."
-   ],
-   "n_authors": 12,
-   "date": "2026-08-02",
-   "abstract": "",
-   "url": "https://doi.org/10.1038/s41535-026-00930-3",
-   "doi": "10.1038/s41535-026-00930-3",
-   "topics": [
-    "Iron-based",
-    "Vortices and junctions"
-   ],
-   "kind": ""
   }
  ],
  "news": [
@@ -4456,6 +4425,38 @@
   }
  ],
  "ai": [
+  {
+   "id": "2612.48360",
+   "source": "arXiv",
+   "title": "High-throughput discovery of ambient-pressure superconductors via rapid screening of electron-phonon coupling",
+   "authors": [
+    "Feng Zheng",
+    "Shiya Chen",
+    "Xiaoxi Zhang",
+    "et al."
+   ],
+   "n_authors": 8,
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "category": "cond-mat.supr-con",
+   "cross_list": false,
+   "abstract": "Accurate calculations of electron-phonon coupling (EPC) remain a major computational bottleneck in high-throughput searches for ambient-pressure superconductors. Here, we review recent advances in rapid EPC screening methods based on physical approximations and machine learning. Using full EPC calculations as benchmarks, we assess the accuracy of these methods in estimating coupling strengths and the reliability of the resulting candidate rankings. We then examine high-throughput searches for conventional superconductors among hydrides, borides, and borocarbides. These studies reveal that small structural distortions can substantially alter EPC and that metal substitution can stabilize the lattice while preserving strong coupling. We also discuss synthesis routes for X₂MH₆ hydrides and the challenge of retaining hydrogen upon decompression. We further examine the roles of phonons and spin fluctuations in systems where the pairing mechanism remains under debate. We conclude with an outlook on the high-throughput discovery of superconductors and propose strategies for identifying materials in which spin fluctuations can mediate pairing.",
+   "url": "https://arxiv.org/abs/2612.48360",
+   "pdf": "https://arxiv.org/pdf/2612.48360",
+   "journal_ref": "",
+   "doi": "",
+   "topics": [
+    "Hydrides",
+    "Electron–phonon",
+    "AI and data"
+   ],
+   "kind": "computation",
+   "categories": [
+    "cond-mat.supr-con"
+   ],
+   "kind_of": "paper",
+   "ai_kind": "experiment"
+  },
   {
    "id": "2612.47067",
    "source": "arXiv",
